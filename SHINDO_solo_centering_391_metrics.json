@@ -1,0 +1,5871 @@
+{
+  "measurement": "Non-transparent alpha bbox; only single-portrait horizontal centering",
+  "count": 391,
+  "portraits": {
+    "chan/찬_바디1_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1003,
+        338,
+        2034,
+        2094
+      ],
+      "visible_w": 1031,
+      "visible_h": 1756,
+      "horizontal_center_shift_ratio": -0.11529356,
+      "visible_height_ratio": 0.831439,
+      "visible_width_ratio": 0.404314
+    },
+    "chan/찬_바디1_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1003,
+        338,
+        2034,
+        2094
+      ],
+      "visible_w": 1031,
+      "visible_h": 1756,
+      "horizontal_center_shift_ratio": -0.11529356,
+      "visible_height_ratio": 0.831439,
+      "visible_width_ratio": 0.404314
+    },
+    "chan/찬_바디1_무시.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1003,
+        338,
+        2034,
+        2094
+      ],
+      "visible_w": 1031,
+      "visible_h": 1756,
+      "horizontal_center_shift_ratio": -0.11529356,
+      "visible_height_ratio": 0.831439,
+      "visible_width_ratio": 0.404314
+    },
+    "chan/찬_바디1_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1003,
+        338,
+        2034,
+        2094
+      ],
+      "visible_w": 1031,
+      "visible_h": 1756,
+      "horizontal_center_shift_ratio": -0.11529356,
+      "visible_height_ratio": 0.831439,
+      "visible_width_ratio": 0.404314
+    },
+    "chan/찬_바디1_뾰로통.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1003,
+        338,
+        2034,
+        2094
+      ],
+      "visible_w": 1031,
+      "visible_h": 1756,
+      "horizontal_center_shift_ratio": -0.11529356,
+      "visible_height_ratio": 0.831439,
+      "visible_width_ratio": 0.404314
+    },
+    "chan/찬_바디1_억울,공포.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1003,
+        338,
+        2034,
+        2094
+      ],
+      "visible_w": 1031,
+      "visible_h": 1756,
+      "horizontal_center_shift_ratio": -0.11529356,
+      "visible_height_ratio": 0.831439,
+      "visible_width_ratio": 0.404314
+    },
+    "chan/찬_바디1_의지가득.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1003,
+        338,
+        2034,
+        2094
+      ],
+      "visible_w": 1031,
+      "visible_h": 1756,
+      "horizontal_center_shift_ratio": -0.11529356,
+      "visible_height_ratio": 0.831439,
+      "visible_width_ratio": 0.404314
+    },
+    "chan/찬_바디1_절박.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1003,
+        338,
+        2034,
+        2094
+      ],
+      "visible_w": 1031,
+      "visible_h": 1756,
+      "horizontal_center_shift_ratio": -0.11529356,
+      "visible_height_ratio": 0.831439,
+      "visible_width_ratio": 0.404314
+    },
+    "chan/찬_바디1_정색.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1003,
+        338,
+        2034,
+        2094
+      ],
+      "visible_w": 1031,
+      "visible_h": 1756,
+      "horizontal_center_shift_ratio": -0.11529356,
+      "visible_height_ratio": 0.831439,
+      "visible_width_ratio": 0.404314
+    },
+    "chan/찬_바디1_질투.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1003,
+        338,
+        2034,
+        2094
+      ],
+      "visible_w": 1031,
+      "visible_h": 1756,
+      "horizontal_center_shift_ratio": -0.11529356,
+      "visible_height_ratio": 0.831439,
+      "visible_width_ratio": 0.404314
+    },
+    "chan/찬_바디1_초조.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1003,
+        338,
+        2034,
+        2094
+      ],
+      "visible_w": 1031,
+      "visible_h": 1756,
+      "horizontal_center_shift_ratio": -0.11529356,
+      "visible_height_ratio": 0.831439,
+      "visible_width_ratio": 0.404314
+    },
+    "chan/찬_바디2_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        977,
+        338,
+        2287,
+        2095
+      ],
+      "visible_w": 1310,
+      "visible_h": 1757,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.831913,
+      "visible_width_ratio": 0.513725
+    },
+    "chan/찬_바디2_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        977,
+        338,
+        2287,
+        2095
+      ],
+      "visible_w": 1310,
+      "visible_h": 1757,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.831913,
+      "visible_width_ratio": 0.513725
+    },
+    "chan/찬_바디2_무시.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        977,
+        338,
+        2287,
+        2095
+      ],
+      "visible_w": 1310,
+      "visible_h": 1757,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.831913,
+      "visible_width_ratio": 0.513725
+    },
+    "chan/찬_바디2_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        977,
+        338,
+        2287,
+        2095
+      ],
+      "visible_w": 1310,
+      "visible_h": 1757,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.831913,
+      "visible_width_ratio": 0.513725
+    },
+    "chan/찬_바디2_뾰로통.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        977,
+        338,
+        2287,
+        2095
+      ],
+      "visible_w": 1310,
+      "visible_h": 1757,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.831913,
+      "visible_width_ratio": 0.513725
+    },
+    "chan/찬_바디2_억울,공포.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        977,
+        338,
+        2287,
+        2095
+      ],
+      "visible_w": 1310,
+      "visible_h": 1757,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.831913,
+      "visible_width_ratio": 0.513725
+    },
+    "chan/찬_바디2_의지가득.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        977,
+        338,
+        2287,
+        2095
+      ],
+      "visible_w": 1310,
+      "visible_h": 1757,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.831913,
+      "visible_width_ratio": 0.513725
+    },
+    "chan/찬_바디2_절박.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        977,
+        338,
+        2287,
+        2095
+      ],
+      "visible_w": 1310,
+      "visible_h": 1757,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.831913,
+      "visible_width_ratio": 0.513725
+    },
+    "chan/찬_바디2_정색.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        977,
+        338,
+        2287,
+        2095
+      ],
+      "visible_w": 1310,
+      "visible_h": 1757,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.831913,
+      "visible_width_ratio": 0.513725
+    },
+    "chan/찬_바디2_질투.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        977,
+        338,
+        2287,
+        2095
+      ],
+      "visible_w": 1310,
+      "visible_h": 1757,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.831913,
+      "visible_width_ratio": 0.513725
+    },
+    "chan/찬_바디2_초조.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        977,
+        338,
+        2287,
+        2095
+      ],
+      "visible_w": 1310,
+      "visible_h": 1757,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.831913,
+      "visible_width_ratio": 0.513725
+    },
+    "chan/찬_바디3_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        838,
+        338,
+        2034,
+        2094
+      ],
+      "visible_w": 1196,
+      "visible_h": 1756,
+      "horizontal_center_shift_ratio": -0.07623106,
+      "visible_height_ratio": 0.831439,
+      "visible_width_ratio": 0.46902
+    },
+    "chan/찬_바디3_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        838,
+        338,
+        2034,
+        2094
+      ],
+      "visible_w": 1196,
+      "visible_h": 1756,
+      "horizontal_center_shift_ratio": -0.07623106,
+      "visible_height_ratio": 0.831439,
+      "visible_width_ratio": 0.46902
+    },
+    "chan/찬_바디3_무시.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        838,
+        338,
+        2034,
+        2094
+      ],
+      "visible_w": 1196,
+      "visible_h": 1756,
+      "horizontal_center_shift_ratio": -0.07623106,
+      "visible_height_ratio": 0.831439,
+      "visible_width_ratio": 0.46902
+    },
+    "chan/찬_바디3_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        838,
+        338,
+        2034,
+        2094
+      ],
+      "visible_w": 1196,
+      "visible_h": 1756,
+      "horizontal_center_shift_ratio": -0.07623106,
+      "visible_height_ratio": 0.831439,
+      "visible_width_ratio": 0.46902
+    },
+    "chan/찬_바디3_뾰로통.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        838,
+        338,
+        2034,
+        2094
+      ],
+      "visible_w": 1196,
+      "visible_h": 1756,
+      "horizontal_center_shift_ratio": -0.07623106,
+      "visible_height_ratio": 0.831439,
+      "visible_width_ratio": 0.46902
+    },
+    "chan/찬_바디3_억울,공포.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        838,
+        338,
+        2034,
+        2094
+      ],
+      "visible_w": 1196,
+      "visible_h": 1756,
+      "horizontal_center_shift_ratio": -0.07623106,
+      "visible_height_ratio": 0.831439,
+      "visible_width_ratio": 0.46902
+    },
+    "chan/찬_바디3_의지가득.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        838,
+        338,
+        2034,
+        2094
+      ],
+      "visible_w": 1196,
+      "visible_h": 1756,
+      "horizontal_center_shift_ratio": -0.07623106,
+      "visible_height_ratio": 0.831439,
+      "visible_width_ratio": 0.46902
+    },
+    "chan/찬_바디3_절박.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        838,
+        338,
+        2034,
+        2094
+      ],
+      "visible_w": 1196,
+      "visible_h": 1756,
+      "horizontal_center_shift_ratio": -0.07623106,
+      "visible_height_ratio": 0.831439,
+      "visible_width_ratio": 0.46902
+    },
+    "chan/찬_바디3_정색.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        838,
+        338,
+        2034,
+        2094
+      ],
+      "visible_w": 1196,
+      "visible_h": 1756,
+      "horizontal_center_shift_ratio": -0.07623106,
+      "visible_height_ratio": 0.831439,
+      "visible_width_ratio": 0.46902
+    },
+    "chan/찬_바디3_질투.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        838,
+        338,
+        2034,
+        2094
+      ],
+      "visible_w": 1196,
+      "visible_h": 1756,
+      "horizontal_center_shift_ratio": -0.07623106,
+      "visible_height_ratio": 0.831439,
+      "visible_width_ratio": 0.46902
+    },
+    "chan/찬_바디3_초조.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        838,
+        338,
+        2034,
+        2094
+      ],
+      "visible_w": 1196,
+      "visible_h": 1756,
+      "horizontal_center_shift_ratio": -0.07623106,
+      "visible_height_ratio": 0.831439,
+      "visible_width_ratio": 0.46902
+    },
+    "chan/찬_바디4_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1040,
+        318,
+        1996,
+        2094
+      ],
+      "visible_w": 956,
+      "visible_h": 1776,
+      "horizontal_center_shift_ratio": -0.11505682,
+      "visible_height_ratio": 0.840909,
+      "visible_width_ratio": 0.374902
+    },
+    "chan/찬_바디4_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1040,
+        318,
+        1996,
+        2094
+      ],
+      "visible_w": 956,
+      "visible_h": 1776,
+      "horizontal_center_shift_ratio": -0.11505682,
+      "visible_height_ratio": 0.840909,
+      "visible_width_ratio": 0.374902
+    },
+    "chan/찬_바디4_무시.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1040,
+        318,
+        1996,
+        2094
+      ],
+      "visible_w": 956,
+      "visible_h": 1776,
+      "horizontal_center_shift_ratio": -0.11505682,
+      "visible_height_ratio": 0.840909,
+      "visible_width_ratio": 0.374902
+    },
+    "chan/찬_바디4_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1040,
+        318,
+        1996,
+        2094
+      ],
+      "visible_w": 956,
+      "visible_h": 1776,
+      "horizontal_center_shift_ratio": -0.11505682,
+      "visible_height_ratio": 0.840909,
+      "visible_width_ratio": 0.374902
+    },
+    "chan/찬_바디4_뾰로통.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1040,
+        318,
+        1996,
+        2094
+      ],
+      "visible_w": 956,
+      "visible_h": 1776,
+      "horizontal_center_shift_ratio": -0.11505682,
+      "visible_height_ratio": 0.840909,
+      "visible_width_ratio": 0.374902
+    },
+    "chan/찬_바디4_억울,공포,공양.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1040,
+        318,
+        1996,
+        2094
+      ],
+      "visible_w": 956,
+      "visible_h": 1776,
+      "horizontal_center_shift_ratio": -0.11505682,
+      "visible_height_ratio": 0.840909,
+      "visible_width_ratio": 0.374902
+    },
+    "chan/찬_바디4_의지가득.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1040,
+        318,
+        1996,
+        2094
+      ],
+      "visible_w": 956,
+      "visible_h": 1776,
+      "horizontal_center_shift_ratio": -0.11505682,
+      "visible_height_ratio": 0.840909,
+      "visible_width_ratio": 0.374902
+    },
+    "chan/찬_바디4_절박.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1040,
+        318,
+        1996,
+        2094
+      ],
+      "visible_w": 956,
+      "visible_h": 1776,
+      "horizontal_center_shift_ratio": -0.11505682,
+      "visible_height_ratio": 0.840909,
+      "visible_width_ratio": 0.374902
+    },
+    "chan/찬_바디4_정색.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1040,
+        318,
+        1996,
+        2094
+      ],
+      "visible_w": 956,
+      "visible_h": 1776,
+      "horizontal_center_shift_ratio": -0.11505682,
+      "visible_height_ratio": 0.840909,
+      "visible_width_ratio": 0.374902
+    },
+    "chan/찬_바디4_질투.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1040,
+        318,
+        1996,
+        2094
+      ],
+      "visible_w": 956,
+      "visible_h": 1776,
+      "horizontal_center_shift_ratio": -0.11505682,
+      "visible_height_ratio": 0.840909,
+      "visible_width_ratio": 0.374902
+    },
+    "chan/찬_바디4_초조.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1040,
+        318,
+        1996,
+        2094
+      ],
+      "visible_w": 956,
+      "visible_h": 1776,
+      "horizontal_center_shift_ratio": -0.11505682,
+      "visible_height_ratio": 0.840909,
+      "visible_width_ratio": 0.374902
+    },
+    "elder/노인네_극대노.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        889,
+        297,
+        2174,
+        2093
+      ],
+      "visible_w": 1285,
+      "visible_h": 1796,
+      "horizontal_center_shift_ratio": -0.12144886,
+      "visible_height_ratio": 0.850379,
+      "visible_width_ratio": 0.503922
+    },
+    "elder/노인네_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        960,
+        296,
+        2073,
+        2094
+      ],
+      "visible_w": 1113,
+      "visible_h": 1798,
+      "horizontal_center_shift_ratio": -0.11434659,
+      "visible_height_ratio": 0.851326,
+      "visible_width_ratio": 0.436471
+    },
+    "elder/노인네_찌푸림.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        960,
+        296,
+        2073,
+        2094
+      ],
+      "visible_w": 1113,
+      "visible_h": 1798,
+      "horizontal_center_shift_ratio": -0.11434659,
+      "visible_height_ratio": 0.851326,
+      "visible_width_ratio": 0.436471
+    },
+    "hansol/한솔_바디1_고민.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1030,
+        239,
+        2029,
+        2094
+      ],
+      "visible_w": 999,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12050189,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.391765
+    },
+    "hansol/한솔_바디1_광기.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1030,
+        239,
+        2029,
+        2094
+      ],
+      "visible_w": 999,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12050189,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.391765
+    },
+    "hansol/한솔_바디1_귀찮음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1030,
+        239,
+        2029,
+        2094
+      ],
+      "visible_w": 999,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12050189,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.391765
+    },
+    "hansol/한솔_바디1_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1030,
+        239,
+        2029,
+        2094
+      ],
+      "visible_w": 999,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12050189,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.391765
+    },
+    "hansol/한솔_바디1_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1030,
+        239,
+        2029,
+        2094
+      ],
+      "visible_w": 999,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12050189,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.391765
+    },
+    "hansol/한솔_바디1_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1030,
+        239,
+        2029,
+        2094
+      ],
+      "visible_w": 999,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12050189,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.391765
+    },
+    "hansol/한솔_바디1_비아냥.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1030,
+        239,
+        2029,
+        2094
+      ],
+      "visible_w": 999,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12050189,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.391765
+    },
+    "hansol/한솔_바디1_지침.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1030,
+        239,
+        2029,
+        2094
+      ],
+      "visible_w": 999,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12050189,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.391765
+    },
+    "hansol/한솔_바디1_휴거.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1030,
+        239,
+        2029,
+        2094
+      ],
+      "visible_w": 999,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12050189,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.391765
+    },
+    "hansol/한솔_바디2_고민.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1088,
+        239,
+        1966,
+        2094
+      ],
+      "visible_w": 878,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.11931818,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.344314
+    },
+    "hansol/한솔_바디2_광기.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1088,
+        239,
+        1966,
+        2094
+      ],
+      "visible_w": 878,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.11931818,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.344314
+    },
+    "hansol/한솔_바디2_귀찮음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1088,
+        239,
+        1966,
+        2094
+      ],
+      "visible_w": 878,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.11931818,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.344314
+    },
+    "hansol/한솔_바디2_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1088,
+        239,
+        1966,
+        2094
+      ],
+      "visible_w": 878,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.11931818,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.344314
+    },
+    "hansol/한솔_바디2_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1088,
+        239,
+        1966,
+        2094
+      ],
+      "visible_w": 878,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.11931818,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.344314
+    },
+    "hansol/한솔_바디2_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1088,
+        239,
+        1966,
+        2094
+      ],
+      "visible_w": 878,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.11931818,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.344314
+    },
+    "hansol/한솔_바디2_비아냥.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1088,
+        239,
+        1966,
+        2094
+      ],
+      "visible_w": 878,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.11931818,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.344314
+    },
+    "hansol/한솔_바디2_지침.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1088,
+        239,
+        1966,
+        2094
+      ],
+      "visible_w": 878,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.11931818,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.344314
+    },
+    "hansol/한솔_바디2_휴거.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1088,
+        239,
+        1966,
+        2094
+      ],
+      "visible_w": 878,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.11931818,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.344314
+    },
+    "hansol/한솔_바디3_고민.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        510,
+        239,
+        2547,
+        2094
+      ],
+      "visible_w": 2037,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12002841,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.798824
+    },
+    "hansol/한솔_바디3_광기.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        510,
+        239,
+        2547,
+        2094
+      ],
+      "visible_w": 2037,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12002841,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.798824
+    },
+    "hansol/한솔_바디3_귀찮음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        510,
+        239,
+        2547,
+        2094
+      ],
+      "visible_w": 2037,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12002841,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.798824
+    },
+    "hansol/한솔_바디3_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        510,
+        239,
+        2547,
+        2094
+      ],
+      "visible_w": 2037,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12002841,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.798824
+    },
+    "hansol/한솔_바디3_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        510,
+        239,
+        2547,
+        2094
+      ],
+      "visible_w": 2037,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12002841,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.798824
+    },
+    "hansol/한솔_바디3_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        510,
+        239,
+        2547,
+        2094
+      ],
+      "visible_w": 2037,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12002841,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.798824
+    },
+    "hansol/한솔_바디3_비아냥.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        510,
+        239,
+        2547,
+        2094
+      ],
+      "visible_w": 2037,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12002841,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.798824
+    },
+    "hansol/한솔_바디3_지침.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        510,
+        239,
+        2547,
+        2094
+      ],
+      "visible_w": 2037,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12002841,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.798824
+    },
+    "hansol/한솔_바디3_휴거.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        510,
+        239,
+        2547,
+        2094
+      ],
+      "visible_w": 2037,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12002841,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.798824
+    },
+    "hansol/한솔_바디4_고민.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1073,
+        239,
+        1987,
+        2094
+      ],
+      "visible_w": 914,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12073864,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.358431
+    },
+    "hansol/한솔_바디4_광기.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1073,
+        239,
+        1987,
+        2094
+      ],
+      "visible_w": 914,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12073864,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.358431
+    },
+    "hansol/한솔_바디4_귀찮음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1073,
+        239,
+        1987,
+        2094
+      ],
+      "visible_w": 914,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12073864,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.358431
+    },
+    "hansol/한솔_바디4_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1073,
+        239,
+        1987,
+        2094
+      ],
+      "visible_w": 914,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12073864,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.358431
+    },
+    "hansol/한솔_바디4_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1073,
+        239,
+        1987,
+        2094
+      ],
+      "visible_w": 914,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12073864,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.358431
+    },
+    "hansol/한솔_바디4_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1073,
+        239,
+        1987,
+        2094
+      ],
+      "visible_w": 914,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12073864,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.358431
+    },
+    "hansol/한솔_바디4_비아냥.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1073,
+        239,
+        1987,
+        2094
+      ],
+      "visible_w": 914,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12073864,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.358431
+    },
+    "hansol/한솔_바디4_지침,공양.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1073,
+        239,
+        1987,
+        2094
+      ],
+      "visible_w": 914,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12073864,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.358431
+    },
+    "hansol/한솔_바디4_휴거.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1073,
+        239,
+        1987,
+        2094
+      ],
+      "visible_w": 914,
+      "visible_h": 1855,
+      "horizontal_center_shift_ratio": -0.12073864,
+      "visible_height_ratio": 0.878314,
+      "visible_width_ratio": 0.358431
+    },
+    "jeonghan/정한_바디1_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1157,
+        271,
+        2044,
+        2094
+      ],
+      "visible_w": 887,
+      "visible_h": 1823,
+      "horizontal_center_shift_ratio": -0.15411932,
+      "visible_height_ratio": 0.863163,
+      "visible_width_ratio": 0.347843
+    },
+    "jeonghan/정한_바디1_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1157,
+        271,
+        2044,
+        2094
+      ],
+      "visible_w": 887,
+      "visible_h": 1823,
+      "horizontal_center_shift_ratio": -0.15411932,
+      "visible_height_ratio": 0.863163,
+      "visible_width_ratio": 0.347843
+    },
+    "jeonghan/정한_바디1_당황.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1157,
+        271,
+        2044,
+        2094
+      ],
+      "visible_w": 887,
+      "visible_h": 1823,
+      "horizontal_center_shift_ratio": -0.15411932,
+      "visible_height_ratio": 0.863163,
+      "visible_width_ratio": 0.347843
+    },
+    "jeonghan/정한_바디1_미묘.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1157,
+        271,
+        2044,
+        2094
+      ],
+      "visible_w": 887,
+      "visible_h": 1823,
+      "horizontal_center_shift_ratio": -0.15411932,
+      "visible_height_ratio": 0.863163,
+      "visible_width_ratio": 0.347843
+    },
+    "jeonghan/정한_바디1_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1157,
+        271,
+        2044,
+        2094
+      ],
+      "visible_w": 887,
+      "visible_h": 1823,
+      "horizontal_center_shift_ratio": -0.15411932,
+      "visible_height_ratio": 0.863163,
+      "visible_width_ratio": 0.347843
+    },
+    "jeonghan/정한_바디1_정색.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1157,
+        271,
+        2044,
+        2094
+      ],
+      "visible_w": 887,
+      "visible_h": 1823,
+      "horizontal_center_shift_ratio": -0.15411932,
+      "visible_height_ratio": 0.863163,
+      "visible_width_ratio": 0.347843
+    },
+    "jeonghan/정한_바디1_초조.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1157,
+        271,
+        2044,
+        2094
+      ],
+      "visible_w": 887,
+      "visible_h": 1823,
+      "horizontal_center_shift_ratio": -0.15411932,
+      "visible_height_ratio": 0.863163,
+      "visible_width_ratio": 0.347843
+    },
+    "jeonghan/정한_바디2_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        731,
+        271,
+        2189,
+        2112
+      ],
+      "visible_w": 1458,
+      "visible_h": 1841,
+      "horizontal_center_shift_ratio": -0.0875947,
+      "visible_height_ratio": 0.871686,
+      "visible_width_ratio": 0.571765
+    },
+    "jeonghan/정한_바디2_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        731,
+        271,
+        2189,
+        2112
+      ],
+      "visible_w": 1458,
+      "visible_h": 1841,
+      "horizontal_center_shift_ratio": -0.0875947,
+      "visible_height_ratio": 0.871686,
+      "visible_width_ratio": 0.571765
+    },
+    "jeonghan/정한_바디2_당황.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        731,
+        271,
+        2189,
+        2112
+      ],
+      "visible_w": 1458,
+      "visible_h": 1841,
+      "horizontal_center_shift_ratio": -0.0875947,
+      "visible_height_ratio": 0.871686,
+      "visible_width_ratio": 0.571765
+    },
+    "jeonghan/정한_바디2_미묘.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        731,
+        271,
+        2189,
+        2112
+      ],
+      "visible_w": 1458,
+      "visible_h": 1841,
+      "horizontal_center_shift_ratio": -0.0875947,
+      "visible_height_ratio": 0.871686,
+      "visible_width_ratio": 0.571765
+    },
+    "jeonghan/정한_바디2_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        731,
+        271,
+        2189,
+        2112
+      ],
+      "visible_w": 1458,
+      "visible_h": 1841,
+      "horizontal_center_shift_ratio": -0.0875947,
+      "visible_height_ratio": 0.871686,
+      "visible_width_ratio": 0.571765
+    },
+    "jeonghan/정한_바디2_정색.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        731,
+        271,
+        2189,
+        2112
+      ],
+      "visible_w": 1458,
+      "visible_h": 1841,
+      "horizontal_center_shift_ratio": -0.0875947,
+      "visible_height_ratio": 0.871686,
+      "visible_width_ratio": 0.571765
+    },
+    "jeonghan/정한_바디2_초조.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        731,
+        271,
+        2189,
+        2112
+      ],
+      "visible_w": 1458,
+      "visible_h": 1841,
+      "horizontal_center_shift_ratio": -0.0875947,
+      "visible_height_ratio": 0.871686,
+      "visible_width_ratio": 0.571765
+    },
+    "jeonghan/정한_바디3_공양,정색.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1157,
+        271,
+        2042,
+        2095
+      ],
+      "visible_w": 885,
+      "visible_h": 1824,
+      "horizontal_center_shift_ratio": -0.15364583,
+      "visible_height_ratio": 0.863636,
+      "visible_width_ratio": 0.347059
+    },
+    "jeonghan/정한_바디3_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1157,
+        271,
+        2042,
+        2095
+      ],
+      "visible_w": 885,
+      "visible_h": 1824,
+      "horizontal_center_shift_ratio": -0.15364583,
+      "visible_height_ratio": 0.863636,
+      "visible_width_ratio": 0.347059
+    },
+    "jeonghan/정한_바디3_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1157,
+        271,
+        2042,
+        2095
+      ],
+      "visible_w": 885,
+      "visible_h": 1824,
+      "horizontal_center_shift_ratio": -0.15364583,
+      "visible_height_ratio": 0.863636,
+      "visible_width_ratio": 0.347059
+    },
+    "jeonghan/정한_바디3_당황.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1157,
+        271,
+        2042,
+        2095
+      ],
+      "visible_w": 885,
+      "visible_h": 1824,
+      "horizontal_center_shift_ratio": -0.15364583,
+      "visible_height_ratio": 0.863636,
+      "visible_width_ratio": 0.347059
+    },
+    "jeonghan/정한_바디3_미묘.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1157,
+        271,
+        2042,
+        2095
+      ],
+      "visible_w": 885,
+      "visible_h": 1824,
+      "horizontal_center_shift_ratio": -0.15364583,
+      "visible_height_ratio": 0.863636,
+      "visible_width_ratio": 0.347059
+    },
+    "jeonghan/정한_바디3_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1157,
+        271,
+        2042,
+        2095
+      ],
+      "visible_w": 885,
+      "visible_h": 1824,
+      "horizontal_center_shift_ratio": -0.15364583,
+      "visible_height_ratio": 0.863636,
+      "visible_width_ratio": 0.347059
+    },
+    "jeonghan/정한_바디3_초조.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1157,
+        271,
+        2042,
+        2095
+      ],
+      "visible_w": 885,
+      "visible_h": 1824,
+      "horizontal_center_shift_ratio": -0.15364583,
+      "visible_height_ratio": 0.863636,
+      "visible_width_ratio": 0.347059
+    },
+    "jihoon/지훈_바디1_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        979,
+        436,
+        2051,
+        2094
+      ],
+      "visible_w": 1072,
+      "visible_h": 1658,
+      "horizontal_center_shift_ratio": -0.11363636,
+      "visible_height_ratio": 0.785038,
+      "visible_width_ratio": 0.420392
+    },
+    "jihoon/지훈_바디1_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        979,
+        436,
+        2051,
+        2094
+      ],
+      "visible_w": 1072,
+      "visible_h": 1658,
+      "horizontal_center_shift_ratio": -0.11363636,
+      "visible_height_ratio": 0.785038,
+      "visible_width_ratio": 0.420392
+    },
+    "jihoon/지훈_바디1_당황.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        979,
+        436,
+        2051,
+        2094
+      ],
+      "visible_w": 1072,
+      "visible_h": 1658,
+      "horizontal_center_shift_ratio": -0.11363636,
+      "visible_height_ratio": 0.785038,
+      "visible_width_ratio": 0.420392
+    },
+    "jihoon/지훈_바디1_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        979,
+        436,
+        2051,
+        2094
+      ],
+      "visible_w": 1072,
+      "visible_h": 1658,
+      "horizontal_center_shift_ratio": -0.11363636,
+      "visible_height_ratio": 0.785038,
+      "visible_width_ratio": 0.420392
+    },
+    "jihoon/지훈_바디1_정색.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        979,
+        436,
+        2051,
+        2094
+      ],
+      "visible_w": 1072,
+      "visible_h": 1658,
+      "horizontal_center_shift_ratio": -0.11363636,
+      "visible_height_ratio": 0.785038,
+      "visible_width_ratio": 0.420392
+    },
+    "jihoon/지훈_바디1_초조.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        979,
+        436,
+        2051,
+        2094
+      ],
+      "visible_w": 1072,
+      "visible_h": 1658,
+      "horizontal_center_shift_ratio": -0.11363636,
+      "visible_height_ratio": 0.785038,
+      "visible_width_ratio": 0.420392
+    },
+    "jihoon/지훈_바디2_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1031,
+        436,
+        2114,
+        2094
+      ],
+      "visible_w": 1083,
+      "visible_h": 1658,
+      "horizontal_center_shift_ratio": -0.14086174,
+      "visible_height_ratio": 0.785038,
+      "visible_width_ratio": 0.424706
+    },
+    "jihoon/지훈_바디2_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1031,
+        436,
+        2114,
+        2094
+      ],
+      "visible_w": 1083,
+      "visible_h": 1658,
+      "horizontal_center_shift_ratio": -0.14086174,
+      "visible_height_ratio": 0.785038,
+      "visible_width_ratio": 0.424706
+    },
+    "jihoon/지훈_바디2_당황.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1031,
+        436,
+        2114,
+        2094
+      ],
+      "visible_w": 1083,
+      "visible_h": 1658,
+      "horizontal_center_shift_ratio": -0.14086174,
+      "visible_height_ratio": 0.785038,
+      "visible_width_ratio": 0.424706
+    },
+    "jihoon/지훈_바디2_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1031,
+        436,
+        2114,
+        2094
+      ],
+      "visible_w": 1083,
+      "visible_h": 1658,
+      "horizontal_center_shift_ratio": -0.14086174,
+      "visible_height_ratio": 0.785038,
+      "visible_width_ratio": 0.424706
+    },
+    "jihoon/지훈_바디2_정색.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1031,
+        436,
+        2114,
+        2094
+      ],
+      "visible_w": 1083,
+      "visible_h": 1658,
+      "horizontal_center_shift_ratio": -0.14086174,
+      "visible_height_ratio": 0.785038,
+      "visible_width_ratio": 0.424706
+    },
+    "jihoon/지훈_바디2_초조.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1031,
+        436,
+        2114,
+        2094
+      ],
+      "visible_w": 1083,
+      "visible_h": 1658,
+      "horizontal_center_shift_ratio": -0.14086174,
+      "visible_height_ratio": 0.785038,
+      "visible_width_ratio": 0.424706
+    },
+    "jihoon/지훈_바디3_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        996,
+        436,
+        2026,
+        2094
+      ],
+      "visible_w": 1030,
+      "visible_h": 1658,
+      "horizontal_center_shift_ratio": -0.11174242,
+      "visible_height_ratio": 0.785038,
+      "visible_width_ratio": 0.403922
+    },
+    "jihoon/지훈_바디3_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        996,
+        436,
+        2026,
+        2094
+      ],
+      "visible_w": 1030,
+      "visible_h": 1658,
+      "horizontal_center_shift_ratio": -0.11174242,
+      "visible_height_ratio": 0.785038,
+      "visible_width_ratio": 0.403922
+    },
+    "jihoon/지훈_바디3_당황.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        996,
+        436,
+        2026,
+        2094
+      ],
+      "visible_w": 1030,
+      "visible_h": 1658,
+      "horizontal_center_shift_ratio": -0.11174242,
+      "visible_height_ratio": 0.785038,
+      "visible_width_ratio": 0.403922
+    },
+    "jihoon/지훈_바디3_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        996,
+        436,
+        2026,
+        2094
+      ],
+      "visible_w": 1030,
+      "visible_h": 1658,
+      "horizontal_center_shift_ratio": -0.11174242,
+      "visible_height_ratio": 0.785038,
+      "visible_width_ratio": 0.403922
+    },
+    "jihoon/지훈_바디3_정색.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        996,
+        436,
+        2026,
+        2094
+      ],
+      "visible_w": 1030,
+      "visible_h": 1658,
+      "horizontal_center_shift_ratio": -0.11174242,
+      "visible_height_ratio": 0.785038,
+      "visible_width_ratio": 0.403922
+    },
+    "jihoon/지훈_바디3_초조,공양.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        996,
+        436,
+        2026,
+        2094
+      ],
+      "visible_w": 1030,
+      "visible_h": 1658,
+      "horizontal_center_shift_ratio": -0.11174242,
+      "visible_height_ratio": 0.785038,
+      "visible_width_ratio": 0.403922
+    },
+    "joshua/조슈아_바디(신도)_걱정(교주).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1196,
+        235,
+        2068,
+        2095
+      ],
+      "visible_w": 872,
+      "visible_h": 1860,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.880682,
+      "visible_width_ratio": 0.341961
+    },
+    "joshua/조슈아_바디(신도)_걱정(신도).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1196,
+        235,
+        2068,
+        2095
+      ],
+      "visible_w": 872,
+      "visible_h": 1860,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.880682,
+      "visible_width_ratio": 0.341961
+    },
+    "joshua/조슈아_바디(신도)_고민(교주).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1196,
+        235,
+        2068,
+        2095
+      ],
+      "visible_w": 872,
+      "visible_h": 1860,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.880682,
+      "visible_width_ratio": 0.341961
+    },
+    "joshua/조슈아_바디(신도)_광기(교주).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1196,
+        235,
+        2068,
+        2095
+      ],
+      "visible_w": 872,
+      "visible_h": 1860,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.880682,
+      "visible_width_ratio": 0.341961
+    },
+    "joshua/조슈아_바디(신도)_기본(교주).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1196,
+        235,
+        2068,
+        2095
+      ],
+      "visible_w": 872,
+      "visible_h": 1860,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.880682,
+      "visible_width_ratio": 0.341961
+    },
+    "joshua/조슈아_바디(신도)_기본(신도).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1196,
+        235,
+        2068,
+        2095
+      ],
+      "visible_w": 872,
+      "visible_h": 1860,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.880682,
+      "visible_width_ratio": 0.341961
+    },
+    "joshua/조슈아_바디(신도)_놀람,흥미(교주).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1196,
+        235,
+        2068,
+        2095
+      ],
+      "visible_w": 872,
+      "visible_h": 1860,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.880682,
+      "visible_width_ratio": 0.341961
+    },
+    "joshua/조슈아_바디(신도)_미소(교주).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1196,
+        235,
+        2068,
+        2095
+      ],
+      "visible_w": 872,
+      "visible_h": 1860,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.880682,
+      "visible_width_ratio": 0.341961
+    },
+    "joshua/조슈아_바디(신도)_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1196,
+        235,
+        2068,
+        2095
+      ],
+      "visible_w": 872,
+      "visible_h": 1860,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.880682,
+      "visible_width_ratio": 0.341961
+    },
+    "joshua/조슈아_바디(신도)_비웃음(교주).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1196,
+        235,
+        2068,
+        2095
+      ],
+      "visible_w": 872,
+      "visible_h": 1860,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.880682,
+      "visible_width_ratio": 0.341961
+    },
+    "joshua/조슈아_바디(신도)_정색(교주).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1196,
+        235,
+        2068,
+        2095
+      ],
+      "visible_w": 872,
+      "visible_h": 1860,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.880682,
+      "visible_width_ratio": 0.341961
+    },
+    "joshua/조슈아_바디1(교주)_걱정(교주).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1108,
+        238,
+        2156,
+        2094
+      ],
+      "visible_w": 1048,
+      "visible_h": 1856,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.878788,
+      "visible_width_ratio": 0.41098
+    },
+    "joshua/조슈아_바디1(교주)_걱정(신도).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1108,
+        238,
+        2156,
+        2094
+      ],
+      "visible_w": 1048,
+      "visible_h": 1856,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.878788,
+      "visible_width_ratio": 0.41098
+    },
+    "joshua/조슈아_바디1(교주)_고민(교주).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1108,
+        238,
+        2156,
+        2094
+      ],
+      "visible_w": 1048,
+      "visible_h": 1856,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.878788,
+      "visible_width_ratio": 0.41098
+    },
+    "joshua/조슈아_바디1(교주)_광기(교주).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1108,
+        238,
+        2156,
+        2094
+      ],
+      "visible_w": 1048,
+      "visible_h": 1856,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.878788,
+      "visible_width_ratio": 0.41098
+    },
+    "joshua/조슈아_바디1(교주)_기본(교주).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1108,
+        238,
+        2156,
+        2094
+      ],
+      "visible_w": 1048,
+      "visible_h": 1856,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.878788,
+      "visible_width_ratio": 0.41098
+    },
+    "joshua/조슈아_바디1(교주)_기본(신도).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1108,
+        238,
+        2156,
+        2094
+      ],
+      "visible_w": 1048,
+      "visible_h": 1856,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.878788,
+      "visible_width_ratio": 0.41098
+    },
+    "joshua/조슈아_바디1(교주)_놀람,흥미(교주).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1108,
+        238,
+        2156,
+        2094
+      ],
+      "visible_w": 1048,
+      "visible_h": 1856,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.878788,
+      "visible_width_ratio": 0.41098
+    },
+    "joshua/조슈아_바디1(교주)_미소(교주).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1108,
+        238,
+        2156,
+        2094
+      ],
+      "visible_w": 1048,
+      "visible_h": 1856,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.878788,
+      "visible_width_ratio": 0.41098
+    },
+    "joshua/조슈아_바디1(교주)_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1108,
+        238,
+        2156,
+        2094
+      ],
+      "visible_w": 1048,
+      "visible_h": 1856,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.878788,
+      "visible_width_ratio": 0.41098
+    },
+    "joshua/조슈아_바디1(교주)_비웃음(교주).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1108,
+        238,
+        2156,
+        2094
+      ],
+      "visible_w": 1048,
+      "visible_h": 1856,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.878788,
+      "visible_width_ratio": 0.41098
+    },
+    "joshua/조슈아_바디1(교주)_정색(교주).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1108,
+        238,
+        2156,
+        2094
+      ],
+      "visible_w": 1048,
+      "visible_h": 1856,
+      "horizontal_center_shift_ratio": -0.16903409,
+      "visible_height_ratio": 0.878788,
+      "visible_width_ratio": 0.41098
+    },
+    "joshua/조슈아_바디2(교주)_걱정(교주).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        743,
+        238,
+        2113,
+        2094
+      ],
+      "visible_w": 1370,
+      "visible_h": 1856,
+      "horizontal_center_shift_ratio": -0.07244318,
+      "visible_height_ratio": 0.878788,
+      "visible_width_ratio": 0.537255
+    },
+    "joshua/조슈아_바디2(교주)_걱정(신도).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        743,
+        238,
+        2113,
+        2094
+      ],
+      "visible_w": 1370,
+      "visible_h": 1856,
+      "horizontal_center_shift_ratio": -0.07244318,
+      "visible_height_ratio": 0.878788,
+      "visible_width_ratio": 0.537255
+    },
+    "joshua/조슈아_바디2(교주)_고민(교주).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        743,
+        238,
+        2113,
+        2094
+      ],
+      "visible_w": 1370,
+      "visible_h": 1856,
+      "horizontal_center_shift_ratio": -0.07244318,
+      "visible_height_ratio": 0.878788,
+      "visible_width_ratio": 0.537255
+    },
+    "joshua/조슈아_바디2(교주)_광기(교주).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        743,
+        238,
+        2113,
+        2094
+      ],
+      "visible_w": 1370,
+      "visible_h": 1856,
+      "horizontal_center_shift_ratio": -0.07244318,
+      "visible_height_ratio": 0.878788,
+      "visible_width_ratio": 0.537255
+    },
+    "joshua/조슈아_바디2(교주)_기본(교주).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        743,
+        238,
+        2113,
+        2094
+      ],
+      "visible_w": 1370,
+      "visible_h": 1856,
+      "horizontal_center_shift_ratio": -0.07244318,
+      "visible_height_ratio": 0.878788,
+      "visible_width_ratio": 0.537255
+    },
+    "joshua/조슈아_바디2(교주)_기본(신도).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        743,
+        238,
+        2113,
+        2094
+      ],
+      "visible_w": 1370,
+      "visible_h": 1856,
+      "horizontal_center_shift_ratio": -0.07244318,
+      "visible_height_ratio": 0.878788,
+      "visible_width_ratio": 0.537255
+    },
+    "joshua/조슈아_바디2(교주)_놀람,흥미(교주).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        743,
+        238,
+        2113,
+        2094
+      ],
+      "visible_w": 1370,
+      "visible_h": 1856,
+      "horizontal_center_shift_ratio": -0.07244318,
+      "visible_height_ratio": 0.878788,
+      "visible_width_ratio": 0.537255
+    },
+    "joshua/조슈아_바디2(교주)_미소(교주).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        743,
+        238,
+        2113,
+        2094
+      ],
+      "visible_w": 1370,
+      "visible_h": 1856,
+      "horizontal_center_shift_ratio": -0.07244318,
+      "visible_height_ratio": 0.878788,
+      "visible_width_ratio": 0.537255
+    },
+    "joshua/조슈아_바디2(교주)_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        743,
+        238,
+        2113,
+        2094
+      ],
+      "visible_w": 1370,
+      "visible_h": 1856,
+      "horizontal_center_shift_ratio": -0.07244318,
+      "visible_height_ratio": 0.878788,
+      "visible_width_ratio": 0.537255
+    },
+    "joshua/조슈아_바디2(교주)_비웃음(교주).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        743,
+        238,
+        2113,
+        2094
+      ],
+      "visible_w": 1370,
+      "visible_h": 1856,
+      "horizontal_center_shift_ratio": -0.07244318,
+      "visible_height_ratio": 0.878788,
+      "visible_width_ratio": 0.537255
+    },
+    "joshua/조슈아_바디2(교주)_정색(교주).png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        743,
+        238,
+        2113,
+        2094
+      ],
+      "visible_w": 1370,
+      "visible_h": 1856,
+      "horizontal_center_shift_ratio": -0.07244318,
+      "visible_height_ratio": 0.878788,
+      "visible_width_ratio": 0.537255
+    },
+    "junhui/준휘_바디1_과자먹음이.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1057,
+        74,
+        2025,
+        2094
+      ],
+      "visible_w": 968,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.12594697,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.379608
+    },
+    "junhui/준휘_바디1_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1057,
+        74,
+        2025,
+        2094
+      ],
+      "visible_w": 968,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.12594697,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.379608
+    },
+    "junhui/준휘_바디1_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1057,
+        74,
+        2025,
+        2094
+      ],
+      "visible_w": 968,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.12594697,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.379608
+    },
+    "junhui/준휘_바디1_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1057,
+        74,
+        2025,
+        2094
+      ],
+      "visible_w": 968,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.12594697,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.379608
+    },
+    "junhui/준휘_바디1_씁슬.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1057,
+        74,
+        2025,
+        2094
+      ],
+      "visible_w": 968,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.12594697,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.379608
+    },
+    "junhui/준휘_바디1_의심.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1057,
+        74,
+        2025,
+        2094
+      ],
+      "visible_w": 968,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.12594697,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.379608
+    },
+    "junhui/준휘_바디1_즉결처형.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1057,
+        74,
+        2025,
+        2094
+      ],
+      "visible_w": 968,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.12594697,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.379608
+    },
+    "junhui/준휘_바디2_과자먹음이.png": {
+      "width": 2259,
+      "height": 2021,
+      "bbox": [
+        240,
+        0,
+        2259,
+        2020
+      ],
+      "visible_w": 2019,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.05937655,
+      "visible_height_ratio": 0.999505,
+      "visible_width_ratio": 0.893758
+    },
+    "junhui/준휘_바디2_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        824,
+        91,
+        2258,
+        2093
+      ],
+      "visible_w": 1434,
+      "visible_h": 2002,
+      "horizontal_center_shift_ratio": -0.12594697,
+      "visible_height_ratio": 0.947917,
+      "visible_width_ratio": 0.562353
+    },
+    "junhui/준휘_바디2_눈웃음.png": {
+      "width": 2259,
+      "height": 2021,
+      "bbox": [
+        240,
+        0,
+        2259,
+        2020
+      ],
+      "visible_w": 2019,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.05937655,
+      "visible_height_ratio": 0.999505,
+      "visible_width_ratio": 0.893758
+    },
+    "junhui/준휘_바디2_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        824,
+        91,
+        2258,
+        2093
+      ],
+      "visible_w": 1434,
+      "visible_h": 2002,
+      "horizontal_center_shift_ratio": -0.12594697,
+      "visible_height_ratio": 0.947917,
+      "visible_width_ratio": 0.562353
+    },
+    "junhui/준휘_바디2_의심.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        824,
+        91,
+        2258,
+        2093
+      ],
+      "visible_w": 1434,
+      "visible_h": 2002,
+      "horizontal_center_shift_ratio": -0.12594697,
+      "visible_height_ratio": 0.947917,
+      "visible_width_ratio": 0.562353
+    },
+    "junhui/준휘_바디3_과자먹음이.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        531,
+        74,
+        2550,
+        2094
+      ],
+      "visible_w": 2019,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.12571023,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.791765
+    },
+    "junhui/준휘_바디3_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        531,
+        74,
+        2550,
+        2094
+      ],
+      "visible_w": 2019,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.12571023,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.791765
+    },
+    "junhui/준휘_바디3_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        531,
+        74,
+        2550,
+        2094
+      ],
+      "visible_w": 2019,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.12571023,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.791765
+    },
+    "junhui/준휘_바디3_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        531,
+        74,
+        2550,
+        2094
+      ],
+      "visible_w": 2019,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.12571023,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.791765
+    },
+    "junhui/준휘_바디3_씁슬.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        531,
+        74,
+        2550,
+        2094
+      ],
+      "visible_w": 2019,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.12571023,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.791765
+    },
+    "junhui/준휘_바디3_의심.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        531,
+        74,
+        2550,
+        2094
+      ],
+      "visible_w": 2019,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.12571023,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.791765
+    },
+    "junhui/준휘_바디3_즉결처형.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        531,
+        74,
+        2550,
+        2094
+      ],
+      "visible_w": 2019,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.12571023,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.791765
+    },
+    "junhui/준휘_바디4_과자먹음이.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1057,
+        74,
+        2025,
+        2094
+      ],
+      "visible_w": 968,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.12594697,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.379608
+    },
+    "junhui/준휘_바디4_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1057,
+        74,
+        2025,
+        2094
+      ],
+      "visible_w": 968,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.12594697,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.379608
+    },
+    "junhui/준휘_바디4_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1057,
+        74,
+        2025,
+        2094
+      ],
+      "visible_w": 968,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.12594697,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.379608
+    },
+    "junhui/준휘_바디4_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1057,
+        74,
+        2025,
+        2094
+      ],
+      "visible_w": 968,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.12594697,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.379608
+    },
+    "junhui/준휘_바디4_씁슬,공양.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1057,
+        74,
+        2025,
+        2094
+      ],
+      "visible_w": 968,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.12594697,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.379608
+    },
+    "junhui/준휘_바디4_의심.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1057,
+        74,
+        2025,
+        2094
+      ],
+      "visible_w": 968,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.12594697,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.379608
+    },
+    "junhui/준휘_바디4_즉결처형.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1057,
+        74,
+        2025,
+        2094
+      ],
+      "visible_w": 968,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.12594697,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.379608
+    },
+    "junhui/준휘_즉결처형_과자먹음이.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        291,
+        74,
+        2473,
+        2094
+      ],
+      "visible_w": 2182,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.05066288,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.855686
+    },
+    "junhui/준휘_즉결처형_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        291,
+        74,
+        2473,
+        2094
+      ],
+      "visible_w": 2182,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.05066288,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.855686
+    },
+    "junhui/준휘_즉결처형_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        291,
+        74,
+        2473,
+        2094
+      ],
+      "visible_w": 2182,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.05066288,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.855686
+    },
+    "junhui/준휘_즉결처형_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        291,
+        74,
+        2473,
+        2094
+      ],
+      "visible_w": 2182,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.05066288,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.855686
+    },
+    "junhui/준휘_즉결처형_씁슬.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        291,
+        74,
+        2473,
+        2094
+      ],
+      "visible_w": 2182,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.05066288,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.855686
+    },
+    "junhui/준휘_즉결처형_의심.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        291,
+        74,
+        2473,
+        2094
+      ],
+      "visible_w": 2182,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.05066288,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.855686
+    },
+    "junhui/준휘_즉결처형_즉결처형.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        291,
+        74,
+        2473,
+        2094
+      ],
+      "visible_w": 2182,
+      "visible_h": 2020,
+      "horizontal_center_shift_ratio": -0.05066288,
+      "visible_height_ratio": 0.956439,
+      "visible_width_ratio": 0.855686
+    },
+    "limbo/림보_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1201,
+        1297,
+        1832,
+        2095
+      ],
+      "visible_w": 631,
+      "visible_h": 798,
+      "horizontal_center_shift_ratio": -0.11434659,
+      "visible_height_ratio": 0.377841,
+      "visible_width_ratio": 0.247451
+    },
+    "limbo/림보_냥.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1201,
+        1297,
+        1832,
+        2095
+      ],
+      "visible_w": 631,
+      "visible_h": 798,
+      "horizontal_center_shift_ratio": -0.11434659,
+      "visible_height_ratio": 0.377841,
+      "visible_width_ratio": 0.247451
+    },
+    "minghao/명호_바디1_감은눈.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1000,
+        127,
+        1958,
+        2092
+      ],
+      "visible_w": 958,
+      "visible_h": 1965,
+      "horizontal_center_shift_ratio": -0.09659091,
+      "visible_height_ratio": 0.930398,
+      "visible_width_ratio": 0.375686
+    },
+    "minghao/명호_바디1_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1000,
+        127,
+        1958,
+        2092
+      ],
+      "visible_w": 958,
+      "visible_h": 1965,
+      "horizontal_center_shift_ratio": -0.09659091,
+      "visible_height_ratio": 0.930398,
+      "visible_width_ratio": 0.375686
+    },
+    "minghao/명호_바디1_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1000,
+        127,
+        1958,
+        2092
+      ],
+      "visible_w": 958,
+      "visible_h": 1965,
+      "horizontal_center_shift_ratio": -0.09659091,
+      "visible_height_ratio": 0.930398,
+      "visible_width_ratio": 0.375686
+    },
+    "minghao/명호_바디1_당황.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1000,
+        127,
+        1958,
+        2092
+      ],
+      "visible_w": 958,
+      "visible_h": 1965,
+      "horizontal_center_shift_ratio": -0.09659091,
+      "visible_height_ratio": 0.930398,
+      "visible_width_ratio": 0.375686
+    },
+    "minghao/명호_바디1_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1000,
+        127,
+        1958,
+        2092
+      ],
+      "visible_w": 958,
+      "visible_h": 1965,
+      "horizontal_center_shift_ratio": -0.09659091,
+      "visible_height_ratio": 0.930398,
+      "visible_width_ratio": 0.375686
+    },
+    "minghao/명호_바디1_분노.png": {
+      "width": 2237,
+      "height": 1961,
+      "bbox": [
+        1098,
+        8,
+        2009,
+        1961
+      ],
+      "visible_w": 911,
+      "visible_h": 1953,
+      "horizontal_center_shift_ratio": -0.2218256,
+      "visible_height_ratio": 0.99592,
+      "visible_width_ratio": 0.407242
+    },
+    "minghao/명호_바디1_절망.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1000,
+        127,
+        1958,
+        2092
+      ],
+      "visible_w": 958,
+      "visible_h": 1965,
+      "horizontal_center_shift_ratio": -0.09659091,
+      "visible_height_ratio": 0.930398,
+      "visible_width_ratio": 0.375686
+    },
+    "minghao/명호_바디1_증오.png": {
+      "width": 2237,
+      "height": 1961,
+      "bbox": [
+        1098,
+        8,
+        2009,
+        1961
+      ],
+      "visible_w": 911,
+      "visible_h": 1953,
+      "horizontal_center_shift_ratio": -0.2218256,
+      "visible_height_ratio": 0.99592,
+      "visible_width_ratio": 0.407242
+    },
+    "minghao/명호_바디1_현실부정.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1000,
+        127,
+        1958,
+        2092
+      ],
+      "visible_w": 958,
+      "visible_h": 1965,
+      "horizontal_center_shift_ratio": -0.09659091,
+      "visible_height_ratio": 0.930398,
+      "visible_width_ratio": 0.375686
+    },
+    "minghao/명호_바디2_감은눈.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        986,
+        127,
+        1971,
+        2092
+      ],
+      "visible_w": 985,
+      "visible_h": 1965,
+      "horizontal_center_shift_ratio": -0.09635417,
+      "visible_height_ratio": 0.930398,
+      "visible_width_ratio": 0.386275
+    },
+    "minghao/명호_바디2_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        986,
+        127,
+        1971,
+        2092
+      ],
+      "visible_w": 985,
+      "visible_h": 1965,
+      "horizontal_center_shift_ratio": -0.09635417,
+      "visible_height_ratio": 0.930398,
+      "visible_width_ratio": 0.386275
+    },
+    "minghao/명호_바디2_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        986,
+        127,
+        1971,
+        2092
+      ],
+      "visible_w": 985,
+      "visible_h": 1965,
+      "horizontal_center_shift_ratio": -0.09635417,
+      "visible_height_ratio": 0.930398,
+      "visible_width_ratio": 0.386275
+    },
+    "minghao/명호_바디2_당황.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        986,
+        127,
+        1971,
+        2092
+      ],
+      "visible_w": 985,
+      "visible_h": 1965,
+      "horizontal_center_shift_ratio": -0.09635417,
+      "visible_height_ratio": 0.930398,
+      "visible_width_ratio": 0.386275
+    },
+    "minghao/명호_바디2_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        986,
+        127,
+        1971,
+        2092
+      ],
+      "visible_w": 985,
+      "visible_h": 1965,
+      "horizontal_center_shift_ratio": -0.09635417,
+      "visible_height_ratio": 0.930398,
+      "visible_width_ratio": 0.386275
+    },
+    "minghao/명호_바디2_분노.png": {
+      "width": 2237,
+      "height": 1961,
+      "bbox": [
+        635,
+        12,
+        2237,
+        1961
+      ],
+      "visible_w": 1602,
+      "visible_h": 1949,
+      "horizontal_center_shift_ratio": -0.16190719,
+      "visible_height_ratio": 0.993881,
+      "visible_width_ratio": 0.716138
+    },
+    "minghao/명호_바디2_절망.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        986,
+        127,
+        1971,
+        2092
+      ],
+      "visible_w": 985,
+      "visible_h": 1965,
+      "horizontal_center_shift_ratio": -0.09635417,
+      "visible_height_ratio": 0.930398,
+      "visible_width_ratio": 0.386275
+    },
+    "minghao/명호_바디2_증오.png": {
+      "width": 2237,
+      "height": 1961,
+      "bbox": [
+        635,
+        12,
+        2237,
+        1961
+      ],
+      "visible_w": 1602,
+      "visible_h": 1949,
+      "horizontal_center_shift_ratio": -0.16190719,
+      "visible_height_ratio": 0.993881,
+      "visible_width_ratio": 0.716138
+    },
+    "minghao/명호_바디2_현실부정.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        986,
+        127,
+        1971,
+        2092
+      ],
+      "visible_w": 985,
+      "visible_h": 1965,
+      "horizontal_center_shift_ratio": -0.09635417,
+      "visible_height_ratio": 0.930398,
+      "visible_width_ratio": 0.386275
+    },
+    "minghao/명호_바디3_감은눈.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        635,
+        145,
+        2237,
+        2094
+      ],
+      "visible_w": 1602,
+      "visible_h": 1949,
+      "horizontal_center_shift_ratio": -0.07623106,
+      "visible_height_ratio": 0.922822,
+      "visible_width_ratio": 0.628235
+    },
+    "minghao/명호_바디3_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        635,
+        145,
+        2237,
+        2094
+      ],
+      "visible_w": 1602,
+      "visible_h": 1949,
+      "horizontal_center_shift_ratio": -0.07623106,
+      "visible_height_ratio": 0.922822,
+      "visible_width_ratio": 0.628235
+    },
+    "minghao/명호_바디3_당황.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        635,
+        145,
+        2237,
+        2094
+      ],
+      "visible_w": 1602,
+      "visible_h": 1949,
+      "horizontal_center_shift_ratio": -0.07623106,
+      "visible_height_ratio": 0.922822,
+      "visible_width_ratio": 0.628235
+    },
+    "minghao/명호_바디3_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        635,
+        145,
+        2237,
+        2094
+      ],
+      "visible_w": 1602,
+      "visible_h": 1949,
+      "horizontal_center_shift_ratio": -0.07623106,
+      "visible_height_ratio": 0.922822,
+      "visible_width_ratio": 0.628235
+    },
+    "minghao/명호_바디3_분노.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        635,
+        145,
+        2237,
+        2094
+      ],
+      "visible_w": 1602,
+      "visible_h": 1949,
+      "horizontal_center_shift_ratio": -0.07623106,
+      "visible_height_ratio": 0.922822,
+      "visible_width_ratio": 0.628235
+    },
+    "minghao/명호_바디3_즉결처형.png": {
+      "width": 2237,
+      "height": 1961,
+      "bbox": [
+        0,
+        0,
+        2186,
+        1961
+      ],
+      "visible_w": 2186,
+      "visible_h": 1961,
+      "horizontal_center_shift_ratio": 0.01300357,
+      "visible_height_ratio": 1.0,
+      "visible_width_ratio": 0.977202
+    },
+    "minghao/명호_바디3_증오.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        635,
+        145,
+        2237,
+        2094
+      ],
+      "visible_w": 1602,
+      "visible_h": 1949,
+      "horizontal_center_shift_ratio": -0.07623106,
+      "visible_height_ratio": 0.922822,
+      "visible_width_ratio": 0.628235
+    },
+    "minghao/명호_바디4_즉결처형.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        0,
+        132,
+        2186,
+        2093
+      ],
+      "visible_w": 2186,
+      "visible_h": 1961,
+      "horizontal_center_shift_ratio": 0.08617424,
+      "visible_height_ratio": 0.928504,
+      "visible_width_ratio": 0.857255
+    },
+    "minghao/명호_바디4_현실부정.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        0,
+        132,
+        2186,
+        2093
+      ],
+      "visible_w": 2186,
+      "visible_h": 1961,
+      "horizontal_center_shift_ratio": 0.08617424,
+      "visible_height_ratio": 0.928504,
+      "visible_width_ratio": 0.857255
+    },
+    "minghao/명호_바디5_절망.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        848,
+        132,
+        2186,
+        2099
+      ],
+      "visible_w": 1338,
+      "visible_h": 1967,
+      "horizontal_center_shift_ratio": -0.11458333,
+      "visible_height_ratio": 0.931345,
+      "visible_width_ratio": 0.524706
+    },
+    "minghao/명호_바디5_현실부정.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        848,
+        132,
+        2186,
+        2099
+      ],
+      "visible_w": 1338,
+      "visible_h": 1967,
+      "horizontal_center_shift_ratio": -0.11458333,
+      "visible_height_ratio": 0.931345,
+      "visible_width_ratio": 0.524706
+    },
+    "minghao/명호_바디6_현실부정,공양.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1047,
+        122,
+        1910,
+        2092
+      ],
+      "visible_w": 863,
+      "visible_h": 1970,
+      "horizontal_center_shift_ratio": -0.09635417,
+      "visible_height_ratio": 0.932765,
+      "visible_width_ratio": 0.338431
+    },
+    "mingyu/민규_바디1_공포.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        729,
+        0,
+        2148,
+        2094
+      ],
+      "visible_w": 1419,
+      "visible_h": 2094,
+      "horizontal_center_shift_ratio": -0.07741477,
+      "visible_height_ratio": 0.991477,
+      "visible_width_ratio": 0.556471
+    },
+    "mingyu/민규_바디1_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        729,
+        0,
+        2148,
+        2094
+      ],
+      "visible_w": 1419,
+      "visible_h": 2094,
+      "horizontal_center_shift_ratio": -0.07741477,
+      "visible_height_ratio": 0.991477,
+      "visible_width_ratio": 0.556471
+    },
+    "mingyu/민규_바디1_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        729,
+        0,
+        2148,
+        2094
+      ],
+      "visible_w": 1419,
+      "visible_h": 2094,
+      "horizontal_center_shift_ratio": -0.07741477,
+      "visible_height_ratio": 0.991477,
+      "visible_width_ratio": 0.556471
+    },
+    "mingyu/민규_바디1_무시.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        729,
+        0,
+        2148,
+        2094
+      ],
+      "visible_w": 1419,
+      "visible_h": 2094,
+      "horizontal_center_shift_ratio": -0.07741477,
+      "visible_height_ratio": 0.991477,
+      "visible_width_ratio": 0.556471
+    },
+    "mingyu/민규_바디1_무표정.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        729,
+        0,
+        2148,
+        2094
+      ],
+      "visible_w": 1419,
+      "visible_h": 2094,
+      "horizontal_center_shift_ratio": -0.07741477,
+      "visible_height_ratio": 0.991477,
+      "visible_width_ratio": 0.556471
+    },
+    "mingyu/민규_바디1_부탁.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        729,
+        0,
+        2148,
+        2094
+      ],
+      "visible_w": 1419,
+      "visible_h": 2094,
+      "horizontal_center_shift_ratio": -0.07741477,
+      "visible_height_ratio": 0.991477,
+      "visible_width_ratio": 0.556471
+    },
+    "mingyu/민규_바디1_삐짐.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        729,
+        0,
+        2148,
+        2094
+      ],
+      "visible_w": 1419,
+      "visible_h": 2094,
+      "horizontal_center_shift_ratio": -0.07741477,
+      "visible_height_ratio": 0.991477,
+      "visible_width_ratio": 0.556471
+    },
+    "mingyu/민규_바디2_공포.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        932,
+        0,
+        2119,
+        2094
+      ],
+      "visible_w": 1187,
+      "visible_h": 2094,
+      "horizontal_center_shift_ratio": -0.11860795,
+      "visible_height_ratio": 0.991477,
+      "visible_width_ratio": 0.46549
+    },
+    "mingyu/민규_바디2_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        932,
+        0,
+        2119,
+        2094
+      ],
+      "visible_w": 1187,
+      "visible_h": 2094,
+      "horizontal_center_shift_ratio": -0.11860795,
+      "visible_height_ratio": 0.991477,
+      "visible_width_ratio": 0.46549
+    },
+    "mingyu/민규_바디2_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        932,
+        0,
+        2119,
+        2094
+      ],
+      "visible_w": 1187,
+      "visible_h": 2094,
+      "horizontal_center_shift_ratio": -0.11860795,
+      "visible_height_ratio": 0.991477,
+      "visible_width_ratio": 0.46549
+    },
+    "mingyu/민규_바디2_무시.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        932,
+        0,
+        2119,
+        2094
+      ],
+      "visible_w": 1187,
+      "visible_h": 2094,
+      "horizontal_center_shift_ratio": -0.11860795,
+      "visible_height_ratio": 0.991477,
+      "visible_width_ratio": 0.46549
+    },
+    "mingyu/민규_바디2_무표정.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        932,
+        0,
+        2119,
+        2094
+      ],
+      "visible_w": 1187,
+      "visible_h": 2094,
+      "horizontal_center_shift_ratio": -0.11860795,
+      "visible_height_ratio": 0.991477,
+      "visible_width_ratio": 0.46549
+    },
+    "mingyu/민규_바디2_부탁.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        932,
+        0,
+        2119,
+        2094
+      ],
+      "visible_w": 1187,
+      "visible_h": 2094,
+      "horizontal_center_shift_ratio": -0.11860795,
+      "visible_height_ratio": 0.991477,
+      "visible_width_ratio": 0.46549
+    },
+    "mingyu/민규_바디2_삐짐.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        932,
+        0,
+        2119,
+        2094
+      ],
+      "visible_w": 1187,
+      "visible_h": 2094,
+      "horizontal_center_shift_ratio": -0.11860795,
+      "visible_height_ratio": 0.991477,
+      "visible_width_ratio": 0.46549
+    },
+    "mingyu/민규_바디3_공포,공양.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        942,
+        0,
+        2146,
+        2094
+      ],
+      "visible_w": 1204,
+      "visible_h": 2094,
+      "horizontal_center_shift_ratio": -0.12736742,
+      "visible_height_ratio": 0.991477,
+      "visible_width_ratio": 0.472157
+    },
+    "mingyu/민규_바디3_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        942,
+        0,
+        2146,
+        2094
+      ],
+      "visible_w": 1204,
+      "visible_h": 2094,
+      "horizontal_center_shift_ratio": -0.12736742,
+      "visible_height_ratio": 0.991477,
+      "visible_width_ratio": 0.472157
+    },
+    "mingyu/민규_바디3_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        942,
+        0,
+        2146,
+        2094
+      ],
+      "visible_w": 1204,
+      "visible_h": 2094,
+      "horizontal_center_shift_ratio": -0.12736742,
+      "visible_height_ratio": 0.991477,
+      "visible_width_ratio": 0.472157
+    },
+    "mingyu/민규_바디3_무시.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        942,
+        0,
+        2146,
+        2094
+      ],
+      "visible_w": 1204,
+      "visible_h": 2094,
+      "horizontal_center_shift_ratio": -0.12736742,
+      "visible_height_ratio": 0.991477,
+      "visible_width_ratio": 0.472157
+    },
+    "mingyu/민규_바디3_무표정.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        942,
+        0,
+        2146,
+        2094
+      ],
+      "visible_w": 1204,
+      "visible_h": 2094,
+      "horizontal_center_shift_ratio": -0.12736742,
+      "visible_height_ratio": 0.991477,
+      "visible_width_ratio": 0.472157
+    },
+    "mingyu/민규_바디3_부탁.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        942,
+        0,
+        2146,
+        2094
+      ],
+      "visible_w": 1204,
+      "visible_h": 2094,
+      "horizontal_center_shift_ratio": -0.12736742,
+      "visible_height_ratio": 0.991477,
+      "visible_width_ratio": 0.472157
+    },
+    "mingyu/민규_바디3_삐짐.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        942,
+        0,
+        2146,
+        2094
+      ],
+      "visible_w": 1204,
+      "visible_h": 2094,
+      "horizontal_center_shift_ratio": -0.12736742,
+      "visible_height_ratio": 0.991477,
+      "visible_width_ratio": 0.472157
+    },
+    "psycho/싸이코_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1221,
+        1222,
+        2001,
+        2098
+      ],
+      "visible_w": 780,
+      "visible_h": 876,
+      "horizontal_center_shift_ratio": -0.15909091,
+      "visible_height_ratio": 0.414773,
+      "visible_width_ratio": 0.305882
+    },
+    "psycho/싸이코_냥.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1221,
+        1222,
+        2001,
+        2098
+      ],
+      "visible_w": 780,
+      "visible_h": 876,
+      "horizontal_center_shift_ratio": -0.15909091,
+      "visible_height_ratio": 0.414773,
+      "visible_width_ratio": 0.305882
+    },
+    "seokmin/석민_바디1_공포.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        884,
+        109,
+        2081,
+        2094
+      ],
+      "visible_w": 1197,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.09824811,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.469412
+    },
+    "seokmin/석민_바디1_광기.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        884,
+        109,
+        2081,
+        2094
+      ],
+      "visible_w": 1197,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.09824811,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.469412
+    },
+    "seokmin/석민_바디1_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        884,
+        109,
+        2081,
+        2094
+      ],
+      "visible_w": 1197,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.09824811,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.469412
+    },
+    "seokmin/석민_바디1_놀람.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        884,
+        109,
+        2081,
+        2094
+      ],
+      "visible_w": 1197,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.09824811,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.469412
+    },
+    "seokmin/석민_바디1_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        884,
+        109,
+        2081,
+        2094
+      ],
+      "visible_w": 1197,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.09824811,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.469412
+    },
+    "seokmin/석민_바디1_당황.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        884,
+        109,
+        2081,
+        2094
+      ],
+      "visible_w": 1197,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.09824811,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.469412
+    },
+    "seokmin/석민_바디1_무표정.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        884,
+        109,
+        2081,
+        2094
+      ],
+      "visible_w": 1197,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.09824811,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.469412
+    },
+    "seokmin/석민_바디1_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        884,
+        109,
+        2081,
+        2094
+      ],
+      "visible_w": 1197,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.09824811,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.469412
+    },
+    "seokmin/석민_바디1_신도화.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        884,
+        109,
+        2081,
+        2094
+      ],
+      "visible_w": 1197,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.09824811,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.469412
+    },
+    "seokmin/석민_바디1_윙크.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        884,
+        109,
+        2081,
+        2094
+      ],
+      "visible_w": 1197,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.09824811,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.469412
+    },
+    "seokmin/석민_바디1_은은미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        884,
+        109,
+        2081,
+        2094
+      ],
+      "visible_w": 1197,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.09824811,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.469412
+    },
+    "seokmin/석민_바디1_초조.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        884,
+        109,
+        2081,
+        2094
+      ],
+      "visible_w": 1197,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.09824811,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.469412
+    },
+    "seokmin/석민_바디2_공포.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        707,
+        109,
+        2053,
+        2094
+      ],
+      "visible_w": 1346,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.04971591,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.527843
+    },
+    "seokmin/석민_바디2_광기.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        707,
+        109,
+        2053,
+        2094
+      ],
+      "visible_w": 1346,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.04971591,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.527843
+    },
+    "seokmin/석민_바디2_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        707,
+        109,
+        2053,
+        2094
+      ],
+      "visible_w": 1346,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.04971591,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.527843
+    },
+    "seokmin/석민_바디2_놀람.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        707,
+        109,
+        2053,
+        2094
+      ],
+      "visible_w": 1346,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.04971591,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.527843
+    },
+    "seokmin/석민_바디2_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        707,
+        109,
+        2053,
+        2094
+      ],
+      "visible_w": 1346,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.04971591,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.527843
+    },
+    "seokmin/석민_바디2_당황.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        707,
+        109,
+        2053,
+        2094
+      ],
+      "visible_w": 1346,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.04971591,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.527843
+    },
+    "seokmin/석민_바디2_무표정.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        707,
+        109,
+        2053,
+        2094
+      ],
+      "visible_w": 1346,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.04971591,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.527843
+    },
+    "seokmin/석민_바디2_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        707,
+        109,
+        2053,
+        2094
+      ],
+      "visible_w": 1346,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.04971591,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.527843
+    },
+    "seokmin/석민_바디2_신도화.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        707,
+        109,
+        2053,
+        2094
+      ],
+      "visible_w": 1346,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.04971591,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.527843
+    },
+    "seokmin/석민_바디2_윙크.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        707,
+        109,
+        2053,
+        2094
+      ],
+      "visible_w": 1346,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.04971591,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.527843
+    },
+    "seokmin/석민_바디2_은은미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        707,
+        109,
+        2053,
+        2094
+      ],
+      "visible_w": 1346,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.04971591,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.527843
+    },
+    "seokmin/석민_바디2_초조.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        707,
+        109,
+        2053,
+        2094
+      ],
+      "visible_w": 1346,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.04971591,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.527843
+    },
+    "seokmin/석민_바디3_공포,공양.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1017,
+        109,
+        1947,
+        2094
+      ],
+      "visible_w": 930,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.09801136,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.364706
+    },
+    "seokmin/석민_바디3_광기.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1017,
+        109,
+        1947,
+        2094
+      ],
+      "visible_w": 930,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.09801136,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.364706
+    },
+    "seokmin/석민_바디3_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1017,
+        109,
+        1947,
+        2094
+      ],
+      "visible_w": 930,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.09801136,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.364706
+    },
+    "seokmin/석민_바디3_놀람.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1017,
+        109,
+        1947,
+        2094
+      ],
+      "visible_w": 930,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.09801136,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.364706
+    },
+    "seokmin/석민_바디3_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1017,
+        109,
+        1947,
+        2094
+      ],
+      "visible_w": 930,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.09801136,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.364706
+    },
+    "seokmin/석민_바디3_당황.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1017,
+        109,
+        1947,
+        2094
+      ],
+      "visible_w": 930,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.09801136,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.364706
+    },
+    "seokmin/석민_바디3_무표정.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1017,
+        109,
+        1947,
+        2094
+      ],
+      "visible_w": 930,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.09801136,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.364706
+    },
+    "seokmin/석민_바디3_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1017,
+        109,
+        1947,
+        2094
+      ],
+      "visible_w": 930,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.09801136,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.364706
+    },
+    "seokmin/석민_바디3_신도화.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1017,
+        109,
+        1947,
+        2094
+      ],
+      "visible_w": 930,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.09801136,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.364706
+    },
+    "seokmin/석민_바디3_윙크.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1017,
+        109,
+        1947,
+        2094
+      ],
+      "visible_w": 930,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.09801136,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.364706
+    },
+    "seokmin/석민_바디3_은은미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1017,
+        109,
+        1947,
+        2094
+      ],
+      "visible_w": 930,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.09801136,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.364706
+    },
+    "seokmin/석민_바디3_초조.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1017,
+        109,
+        1947,
+        2094
+      ],
+      "visible_w": 930,
+      "visible_h": 1985,
+      "horizontal_center_shift_ratio": -0.09801136,
+      "visible_height_ratio": 0.939867,
+      "visible_width_ratio": 0.364706
+    },
+    "seungcheol/승철_바디1_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        990,
+        253,
+        2184,
+        2097
+      ],
+      "visible_w": 1194,
+      "visible_h": 1844,
+      "horizontal_center_shift_ratio": -0.14772727,
+      "visible_height_ratio": 0.873106,
+      "visible_width_ratio": 0.468235
+    },
+    "seungcheol/승철_바디1_노려봄.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        990,
+        253,
+        2184,
+        2097
+      ],
+      "visible_w": 1194,
+      "visible_h": 1844,
+      "horizontal_center_shift_ratio": -0.14772727,
+      "visible_height_ratio": 0.873106,
+      "visible_width_ratio": 0.468235
+    },
+    "seungcheol/승철_바디1_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        990,
+        253,
+        2184,
+        2097
+      ],
+      "visible_w": 1194,
+      "visible_h": 1844,
+      "horizontal_center_shift_ratio": -0.14772727,
+      "visible_height_ratio": 0.873106,
+      "visible_width_ratio": 0.468235
+    },
+    "seungcheol/승철_바디1_당황.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        990,
+        253,
+        2184,
+        2097
+      ],
+      "visible_w": 1194,
+      "visible_h": 1844,
+      "horizontal_center_shift_ratio": -0.14772727,
+      "visible_height_ratio": 0.873106,
+      "visible_width_ratio": 0.468235
+    },
+    "seungcheol/승철_바디1_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        990,
+        253,
+        2184,
+        2097
+      ],
+      "visible_w": 1194,
+      "visible_h": 1844,
+      "horizontal_center_shift_ratio": -0.14772727,
+      "visible_height_ratio": 0.873106,
+      "visible_width_ratio": 0.468235
+    },
+    "seungcheol/승철_바디1_분노.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        990,
+        253,
+        2184,
+        2097
+      ],
+      "visible_w": 1194,
+      "visible_h": 1844,
+      "horizontal_center_shift_ratio": -0.14772727,
+      "visible_height_ratio": 0.873106,
+      "visible_width_ratio": 0.468235
+    },
+    "seungcheol/승철_바디1_절망.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        990,
+        253,
+        2184,
+        2097
+      ],
+      "visible_w": 1194,
+      "visible_h": 1844,
+      "horizontal_center_shift_ratio": -0.14772727,
+      "visible_height_ratio": 0.873106,
+      "visible_width_ratio": 0.468235
+    },
+    "seungcheol/승철_바디2_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        776,
+        253,
+        2136,
+        2095
+      ],
+      "visible_w": 1360,
+      "visible_h": 1842,
+      "horizontal_center_shift_ratio": -0.08570076,
+      "visible_height_ratio": 0.872159,
+      "visible_width_ratio": 0.533333
+    },
+    "seungcheol/승철_바디2_노려봄.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        776,
+        253,
+        2136,
+        2095
+      ],
+      "visible_w": 1360,
+      "visible_h": 1842,
+      "horizontal_center_shift_ratio": -0.08570076,
+      "visible_height_ratio": 0.872159,
+      "visible_width_ratio": 0.533333
+    },
+    "seungcheol/승철_바디2_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        776,
+        253,
+        2136,
+        2095
+      ],
+      "visible_w": 1360,
+      "visible_h": 1842,
+      "horizontal_center_shift_ratio": -0.08570076,
+      "visible_height_ratio": 0.872159,
+      "visible_width_ratio": 0.533333
+    },
+    "seungcheol/승철_바디2_당황.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        776,
+        253,
+        2136,
+        2095
+      ],
+      "visible_w": 1360,
+      "visible_h": 1842,
+      "horizontal_center_shift_ratio": -0.08570076,
+      "visible_height_ratio": 0.872159,
+      "visible_width_ratio": 0.533333
+    },
+    "seungcheol/승철_바디2_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        776,
+        253,
+        2136,
+        2095
+      ],
+      "visible_w": 1360,
+      "visible_h": 1842,
+      "horizontal_center_shift_ratio": -0.08570076,
+      "visible_height_ratio": 0.872159,
+      "visible_width_ratio": 0.533333
+    },
+    "seungcheol/승철_바디2_분노.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        776,
+        253,
+        2136,
+        2095
+      ],
+      "visible_w": 1360,
+      "visible_h": 1842,
+      "horizontal_center_shift_ratio": -0.08570076,
+      "visible_height_ratio": 0.872159,
+      "visible_width_ratio": 0.533333
+    },
+    "seungcheol/승철_바디2_절망.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        776,
+        253,
+        2136,
+        2095
+      ],
+      "visible_w": 1360,
+      "visible_h": 1842,
+      "horizontal_center_shift_ratio": -0.08570076,
+      "visible_height_ratio": 0.872159,
+      "visible_width_ratio": 0.533333
+    },
+    "seungcheol/승철_바디3_공양.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1091,
+        305,
+        2199,
+        2096
+      ],
+      "visible_w": 1108,
+      "visible_h": 1791,
+      "horizontal_center_shift_ratio": -0.17518939,
+      "visible_height_ratio": 0.848011,
+      "visible_width_ratio": 0.43451
+    },
+    "seungkwan/승관_바디1_걱정.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1036,
+        267,
+        2038,
+        2094
+      ],
+      "visible_w": 1002,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12405303,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.392941
+    },
+    "seungkwan/승관_바디1_고민.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1036,
+        267,
+        2038,
+        2094
+      ],
+      "visible_w": 1002,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12405303,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.392941
+    },
+    "seungkwan/승관_바디1_공포.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1036,
+        267,
+        2038,
+        2094
+      ],
+      "visible_w": 1002,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12405303,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.392941
+    },
+    "seungkwan/승관_바디1_기겁.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1036,
+        267,
+        2038,
+        2094
+      ],
+      "visible_w": 1002,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12405303,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.392941
+    },
+    "seungkwan/승관_바디1_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1036,
+        267,
+        2038,
+        2094
+      ],
+      "visible_w": 1002,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12405303,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.392941
+    },
+    "seungkwan/승관_바디1_놀람.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1036,
+        267,
+        2038,
+        2094
+      ],
+      "visible_w": 1002,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12405303,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.392941
+    },
+    "seungkwan/승관_바디1_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1036,
+        267,
+        2038,
+        2094
+      ],
+      "visible_w": 1002,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12405303,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.392941
+    },
+    "seungkwan/승관_바디1_단호.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1036,
+        267,
+        2038,
+        2094
+      ],
+      "visible_w": 1002,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12405303,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.392941
+    },
+    "seungkwan/승관_바디1_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1036,
+        267,
+        2038,
+        2094
+      ],
+      "visible_w": 1002,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12405303,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.392941
+    },
+    "seungkwan/승관_바디1_삐질삐질.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1036,
+        267,
+        2038,
+        2094
+      ],
+      "visible_w": 1002,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12405303,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.392941
+    },
+    "seungkwan/승관_바디1_신도화.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1036,
+        267,
+        2038,
+        2094
+      ],
+      "visible_w": 1002,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12405303,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.392941
+    },
+    "seungkwan/승관_바디1_씁슬.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1036,
+        267,
+        2038,
+        2094
+      ],
+      "visible_w": 1002,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12405303,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.392941
+    },
+    "seungkwan/승관_바디1_절망.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1036,
+        267,
+        2038,
+        2094
+      ],
+      "visible_w": 1002,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12405303,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.392941
+    },
+    "seungkwan/승관_바디2_걱정.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1000,
+        267,
+        2073,
+        2094
+      ],
+      "visible_w": 1073,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.420784
+    },
+    "seungkwan/승관_바디2_고민.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1000,
+        267,
+        2073,
+        2094
+      ],
+      "visible_w": 1073,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.420784
+    },
+    "seungkwan/승관_바디2_공포.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1000,
+        267,
+        2073,
+        2094
+      ],
+      "visible_w": 1073,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.420784
+    },
+    "seungkwan/승관_바디2_기겁.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1000,
+        267,
+        2073,
+        2094
+      ],
+      "visible_w": 1073,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.420784
+    },
+    "seungkwan/승관_바디2_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1000,
+        267,
+        2073,
+        2094
+      ],
+      "visible_w": 1073,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.420784
+    },
+    "seungkwan/승관_바디2_놀람.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1000,
+        267,
+        2073,
+        2094
+      ],
+      "visible_w": 1073,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.420784
+    },
+    "seungkwan/승관_바디2_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1000,
+        267,
+        2073,
+        2094
+      ],
+      "visible_w": 1073,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.420784
+    },
+    "seungkwan/승관_바디2_단호.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1000,
+        267,
+        2073,
+        2094
+      ],
+      "visible_w": 1073,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.420784
+    },
+    "seungkwan/승관_바디2_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1000,
+        267,
+        2073,
+        2094
+      ],
+      "visible_w": 1073,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.420784
+    },
+    "seungkwan/승관_바디2_삐질삐질.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1000,
+        267,
+        2073,
+        2094
+      ],
+      "visible_w": 1073,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.420784
+    },
+    "seungkwan/승관_바디2_신도화.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1000,
+        267,
+        2073,
+        2094
+      ],
+      "visible_w": 1073,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.420784
+    },
+    "seungkwan/승관_바디2_씁슬.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1000,
+        267,
+        2073,
+        2094
+      ],
+      "visible_w": 1073,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.420784
+    },
+    "seungkwan/승관_바디2_절망.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1000,
+        267,
+        2073,
+        2094
+      ],
+      "visible_w": 1073,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.420784
+    },
+    "seungkwan/승관_바디3_걱정.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        666,
+        267,
+        2407,
+        2094
+      ],
+      "visible_w": 1741,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.682745
+    },
+    "seungkwan/승관_바디3_고민.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        666,
+        267,
+        2407,
+        2094
+      ],
+      "visible_w": 1741,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.682745
+    },
+    "seungkwan/승관_바디3_공양.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        666,
+        267,
+        2407,
+        2094
+      ],
+      "visible_w": 1741,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.682745
+    },
+    "seungkwan/승관_바디3_공포, 공양.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        666,
+        267,
+        2407,
+        2094
+      ],
+      "visible_w": 1741,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.682745
+    },
+    "seungkwan/승관_바디3_공포.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        666,
+        267,
+        2407,
+        2094
+      ],
+      "visible_w": 1741,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.682745
+    },
+    "seungkwan/승관_바디3_기겁.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        666,
+        267,
+        2407,
+        2094
+      ],
+      "visible_w": 1741,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.682745
+    },
+    "seungkwan/승관_바디3_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        666,
+        267,
+        2407,
+        2094
+      ],
+      "visible_w": 1741,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.682745
+    },
+    "seungkwan/승관_바디3_놀람.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        666,
+        267,
+        2407,
+        2094
+      ],
+      "visible_w": 1741,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.682745
+    },
+    "seungkwan/승관_바디3_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        666,
+        267,
+        2407,
+        2094
+      ],
+      "visible_w": 1741,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.682745
+    },
+    "seungkwan/승관_바디3_단호.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        666,
+        267,
+        2407,
+        2094
+      ],
+      "visible_w": 1741,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.682745
+    },
+    "seungkwan/승관_바디3_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        666,
+        267,
+        2407,
+        2094
+      ],
+      "visible_w": 1741,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.682745
+    },
+    "seungkwan/승관_바디3_삐질삐질.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        666,
+        267,
+        2407,
+        2094
+      ],
+      "visible_w": 1741,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.682745
+    },
+    "seungkwan/승관_바디3_신도화.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        666,
+        267,
+        2407,
+        2094
+      ],
+      "visible_w": 1741,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.682745
+    },
+    "seungkwan/승관_바디3_씁슬.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        666,
+        267,
+        2407,
+        2094
+      ],
+      "visible_w": 1741,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.682745
+    },
+    "seungkwan/승관_바디3_절망.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        666,
+        267,
+        2407,
+        2094
+      ],
+      "visible_w": 1741,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12381629,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.682745
+    },
+    "seungkwan/승관_바디4_걱정.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1036,
+        267,
+        2038,
+        2094
+      ],
+      "visible_w": 1002,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12405303,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.392941
+    },
+    "seungkwan/승관_바디4_고민.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1036,
+        267,
+        2038,
+        2094
+      ],
+      "visible_w": 1002,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12405303,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.392941
+    },
+    "seungkwan/승관_바디4_공포, 공양.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1036,
+        267,
+        2038,
+        2094
+      ],
+      "visible_w": 1002,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12405303,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.392941
+    },
+    "seungkwan/승관_바디4_기겁.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1036,
+        267,
+        2038,
+        2094
+      ],
+      "visible_w": 1002,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12405303,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.392941
+    },
+    "seungkwan/승관_바디4_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1036,
+        267,
+        2038,
+        2094
+      ],
+      "visible_w": 1002,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12405303,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.392941
+    },
+    "seungkwan/승관_바디4_놀람.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1036,
+        267,
+        2038,
+        2094
+      ],
+      "visible_w": 1002,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12405303,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.392941
+    },
+    "seungkwan/승관_바디4_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1036,
+        267,
+        2038,
+        2094
+      ],
+      "visible_w": 1002,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12405303,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.392941
+    },
+    "seungkwan/승관_바디4_단호.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1036,
+        267,
+        2038,
+        2094
+      ],
+      "visible_w": 1002,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12405303,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.392941
+    },
+    "seungkwan/승관_바디4_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1036,
+        267,
+        2038,
+        2094
+      ],
+      "visible_w": 1002,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12405303,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.392941
+    },
+    "seungkwan/승관_바디4_삐질삐질.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1036,
+        267,
+        2038,
+        2094
+      ],
+      "visible_w": 1002,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12405303,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.392941
+    },
+    "seungkwan/승관_바디4_신도화.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1036,
+        267,
+        2038,
+        2094
+      ],
+      "visible_w": 1002,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12405303,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.392941
+    },
+    "seungkwan/승관_바디4_씁슬.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1036,
+        267,
+        2038,
+        2094
+      ],
+      "visible_w": 1002,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12405303,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.392941
+    },
+    "seungkwan/승관_바디4_절망.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1036,
+        267,
+        2038,
+        2094
+      ],
+      "visible_w": 1002,
+      "visible_h": 1827,
+      "horizontal_center_shift_ratio": -0.12405303,
+      "visible_height_ratio": 0.865057,
+      "visible_width_ratio": 0.392941
+    },
+    "soonyoung/순영_바디1_고민.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1043,
+        251,
+        2114,
+        2094
+      ],
+      "visible_w": 1071,
+      "visible_h": 1843,
+      "horizontal_center_shift_ratio": -0.14370265,
+      "visible_height_ratio": 0.872633,
+      "visible_width_ratio": 0.42
+    },
+    "soonyoung/순영_바디1_공양.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1043,
+        251,
+        2114,
+        2094
+      ],
+      "visible_w": 1071,
+      "visible_h": 1843,
+      "horizontal_center_shift_ratio": -0.14370265,
+      "visible_height_ratio": 0.872633,
+      "visible_width_ratio": 0.42
+    },
+    "soonyoung/순영_바디1_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1043,
+        251,
+        2114,
+        2094
+      ],
+      "visible_w": 1071,
+      "visible_h": 1843,
+      "horizontal_center_shift_ratio": -0.14370265,
+      "visible_height_ratio": 0.872633,
+      "visible_width_ratio": 0.42
+    },
+    "soonyoung/순영_바디1_노려봄.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1043,
+        251,
+        2114,
+        2094
+      ],
+      "visible_w": 1071,
+      "visible_h": 1843,
+      "horizontal_center_shift_ratio": -0.14370265,
+      "visible_height_ratio": 0.872633,
+      "visible_width_ratio": 0.42
+    },
+    "soonyoung/순영_바디1_눈뜬의아.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1043,
+        251,
+        2114,
+        2094
+      ],
+      "visible_w": 1071,
+      "visible_h": 1843,
+      "horizontal_center_shift_ratio": -0.14370265,
+      "visible_height_ratio": 0.872633,
+      "visible_width_ratio": 0.42
+    },
+    "soonyoung/순영_바디1_당황.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1043,
+        251,
+        2114,
+        2094
+      ],
+      "visible_w": 1071,
+      "visible_h": 1843,
+      "horizontal_center_shift_ratio": -0.14370265,
+      "visible_height_ratio": 0.872633,
+      "visible_width_ratio": 0.42
+    },
+    "soonyoung/순영_바디1_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1043,
+        251,
+        2114,
+        2094
+      ],
+      "visible_w": 1071,
+      "visible_h": 1843,
+      "horizontal_center_shift_ratio": -0.14370265,
+      "visible_height_ratio": 0.872633,
+      "visible_width_ratio": 0.42
+    },
+    "soonyoung/순영_바디1_의아.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1043,
+        251,
+        2114,
+        2094
+      ],
+      "visible_w": 1071,
+      "visible_h": 1843,
+      "horizontal_center_shift_ratio": -0.14370265,
+      "visible_height_ratio": 0.872633,
+      "visible_width_ratio": 0.42
+    },
+    "soonyoung/순영_바디1_질색.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1043,
+        251,
+        2114,
+        2094
+      ],
+      "visible_w": 1071,
+      "visible_h": 1843,
+      "horizontal_center_shift_ratio": -0.14370265,
+      "visible_height_ratio": 0.872633,
+      "visible_width_ratio": 0.42
+    },
+    "soonyoung/순영_바디2_고민.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        974,
+        251,
+        2182,
+        2091
+      ],
+      "visible_w": 1208,
+      "visible_h": 1840,
+      "horizontal_center_shift_ratio": -0.14346591,
+      "visible_height_ratio": 0.871212,
+      "visible_width_ratio": 0.473725
+    },
+    "soonyoung/순영_바디2_공양.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        974,
+        251,
+        2182,
+        2091
+      ],
+      "visible_w": 1208,
+      "visible_h": 1840,
+      "horizontal_center_shift_ratio": -0.14346591,
+      "visible_height_ratio": 0.871212,
+      "visible_width_ratio": 0.473725
+    },
+    "soonyoung/순영_바디2_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        974,
+        251,
+        2182,
+        2091
+      ],
+      "visible_w": 1208,
+      "visible_h": 1840,
+      "horizontal_center_shift_ratio": -0.14346591,
+      "visible_height_ratio": 0.871212,
+      "visible_width_ratio": 0.473725
+    },
+    "soonyoung/순영_바디2_노려봄.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        974,
+        251,
+        2182,
+        2091
+      ],
+      "visible_w": 1208,
+      "visible_h": 1840,
+      "horizontal_center_shift_ratio": -0.14346591,
+      "visible_height_ratio": 0.871212,
+      "visible_width_ratio": 0.473725
+    },
+    "soonyoung/순영_바디2_눈뜬의아.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        974,
+        251,
+        2182,
+        2091
+      ],
+      "visible_w": 1208,
+      "visible_h": 1840,
+      "horizontal_center_shift_ratio": -0.14346591,
+      "visible_height_ratio": 0.871212,
+      "visible_width_ratio": 0.473725
+    },
+    "soonyoung/순영_바디2_당황.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        974,
+        251,
+        2182,
+        2091
+      ],
+      "visible_w": 1208,
+      "visible_h": 1840,
+      "horizontal_center_shift_ratio": -0.14346591,
+      "visible_height_ratio": 0.871212,
+      "visible_width_ratio": 0.473725
+    },
+    "soonyoung/순영_바디2_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        974,
+        251,
+        2182,
+        2091
+      ],
+      "visible_w": 1208,
+      "visible_h": 1840,
+      "horizontal_center_shift_ratio": -0.14346591,
+      "visible_height_ratio": 0.871212,
+      "visible_width_ratio": 0.473725
+    },
+    "soonyoung/순영_바디2_의아.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        974,
+        251,
+        2182,
+        2091
+      ],
+      "visible_w": 1208,
+      "visible_h": 1840,
+      "horizontal_center_shift_ratio": -0.14346591,
+      "visible_height_ratio": 0.871212,
+      "visible_width_ratio": 0.473725
+    },
+    "soonyoung/순영_바디2_질색.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        974,
+        251,
+        2182,
+        2091
+      ],
+      "visible_w": 1208,
+      "visible_h": 1840,
+      "horizontal_center_shift_ratio": -0.14346591,
+      "visible_height_ratio": 0.871212,
+      "visible_width_ratio": 0.473725
+    },
+    "soonyoung/순영_바디3_고민.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1103,
+        251,
+        2054,
+        2094
+      ],
+      "visible_w": 951,
+      "visible_h": 1843,
+      "horizontal_center_shift_ratio": -0.14370265,
+      "visible_height_ratio": 0.872633,
+      "visible_width_ratio": 0.372941
+    },
+    "soonyoung/순영_바디3_공양.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1103,
+        251,
+        2054,
+        2094
+      ],
+      "visible_w": 951,
+      "visible_h": 1843,
+      "horizontal_center_shift_ratio": -0.14370265,
+      "visible_height_ratio": 0.872633,
+      "visible_width_ratio": 0.372941
+    },
+    "soonyoung/순영_바디3_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1103,
+        251,
+        2054,
+        2094
+      ],
+      "visible_w": 951,
+      "visible_h": 1843,
+      "horizontal_center_shift_ratio": -0.14370265,
+      "visible_height_ratio": 0.872633,
+      "visible_width_ratio": 0.372941
+    },
+    "soonyoung/순영_바디3_노려봄.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1103,
+        251,
+        2054,
+        2094
+      ],
+      "visible_w": 951,
+      "visible_h": 1843,
+      "horizontal_center_shift_ratio": -0.14370265,
+      "visible_height_ratio": 0.872633,
+      "visible_width_ratio": 0.372941
+    },
+    "soonyoung/순영_바디3_눈뜬 의아.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1103,
+        251,
+        2054,
+        2094
+      ],
+      "visible_w": 951,
+      "visible_h": 1843,
+      "horizontal_center_shift_ratio": -0.14370265,
+      "visible_height_ratio": 0.872633,
+      "visible_width_ratio": 0.372941
+    },
+    "soonyoung/순영_바디3_당황.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1103,
+        251,
+        2054,
+        2094
+      ],
+      "visible_w": 951,
+      "visible_h": 1843,
+      "horizontal_center_shift_ratio": -0.14370265,
+      "visible_height_ratio": 0.872633,
+      "visible_width_ratio": 0.372941
+    },
+    "soonyoung/순영_바디3_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1103,
+        251,
+        2054,
+        2094
+      ],
+      "visible_w": 951,
+      "visible_h": 1843,
+      "horizontal_center_shift_ratio": -0.14370265,
+      "visible_height_ratio": 0.872633,
+      "visible_width_ratio": 0.372941
+    },
+    "soonyoung/순영_바디3_의아.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1103,
+        251,
+        2054,
+        2094
+      ],
+      "visible_w": 951,
+      "visible_h": 1843,
+      "horizontal_center_shift_ratio": -0.14370265,
+      "visible_height_ratio": 0.872633,
+      "visible_width_ratio": 0.372941
+    },
+    "soonyoung/순영_바디3_질색.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1103,
+        251,
+        2054,
+        2094
+      ],
+      "visible_w": 951,
+      "visible_h": 1843,
+      "horizontal_center_shift_ratio": -0.14370265,
+      "visible_height_ratio": 0.872633,
+      "visible_width_ratio": 0.372941
+    },
+    "wonwoo/원우_바디1_계략.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1037,
+        86,
+        2044,
+        2095
+      ],
+      "visible_w": 1007,
+      "visible_h": 2009,
+      "horizontal_center_shift_ratio": -0.12571023,
+      "visible_height_ratio": 0.951231,
+      "visible_width_ratio": 0.394902
+    },
+    "wonwoo/원우_바디1_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1037,
+        86,
+        2044,
+        2095
+      ],
+      "visible_w": 1007,
+      "visible_h": 2009,
+      "horizontal_center_shift_ratio": -0.12571023,
+      "visible_height_ratio": 0.951231,
+      "visible_width_ratio": 0.394902
+    },
+    "wonwoo/원우_바디1_노려봄.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1037,
+        86,
+        2044,
+        2095
+      ],
+      "visible_w": 1007,
+      "visible_h": 2009,
+      "horizontal_center_shift_ratio": -0.12571023,
+      "visible_height_ratio": 0.951231,
+      "visible_width_ratio": 0.394902
+    },
+    "wonwoo/원우_바디1_눈감음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1037,
+        86,
+        2044,
+        2095
+      ],
+      "visible_w": 1007,
+      "visible_h": 2009,
+      "horizontal_center_shift_ratio": -0.12571023,
+      "visible_height_ratio": 0.951231,
+      "visible_width_ratio": 0.394902
+    },
+    "wonwoo/원우_바디1_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1037,
+        86,
+        2044,
+        2095
+      ],
+      "visible_w": 1007,
+      "visible_h": 2009,
+      "horizontal_center_shift_ratio": -0.12571023,
+      "visible_height_ratio": 0.951231,
+      "visible_width_ratio": 0.394902
+    },
+    "wonwoo/원우_바디1_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1037,
+        86,
+        2044,
+        2095
+      ],
+      "visible_w": 1007,
+      "visible_h": 2009,
+      "horizontal_center_shift_ratio": -0.12571023,
+      "visible_height_ratio": 0.951231,
+      "visible_width_ratio": 0.394902
+    },
+    "wonwoo/원우_바디1_쎄함.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1037,
+        86,
+        2044,
+        2095
+      ],
+      "visible_w": 1007,
+      "visible_h": 2009,
+      "horizontal_center_shift_ratio": -0.12571023,
+      "visible_height_ratio": 0.951231,
+      "visible_width_ratio": 0.394902
+    },
+    "wonwoo/원우_바디1_어이없음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        1037,
+        86,
+        2044,
+        2095
+      ],
+      "visible_w": 1007,
+      "visible_h": 2009,
+      "horizontal_center_shift_ratio": -0.12571023,
+      "visible_height_ratio": 0.951231,
+      "visible_width_ratio": 0.394902
+    },
+    "wonwoo/원우_바디2_계략.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        957,
+        86,
+        2125,
+        2098
+      ],
+      "visible_w": 1168,
+      "visible_h": 2012,
+      "horizontal_center_shift_ratio": -0.12594697,
+      "visible_height_ratio": 0.952652,
+      "visible_width_ratio": 0.458039
+    },
+    "wonwoo/원우_바디2_기본.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        957,
+        86,
+        2125,
+        2098
+      ],
+      "visible_w": 1168,
+      "visible_h": 2012,
+      "horizontal_center_shift_ratio": -0.12594697,
+      "visible_height_ratio": 0.952652,
+      "visible_width_ratio": 0.458039
+    },
+    "wonwoo/원우_바디2_노려봄.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        957,
+        86,
+        2125,
+        2098
+      ],
+      "visible_w": 1168,
+      "visible_h": 2012,
+      "horizontal_center_shift_ratio": -0.12594697,
+      "visible_height_ratio": 0.952652,
+      "visible_width_ratio": 0.458039
+    },
+    "wonwoo/원우_바디2_눈감음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        957,
+        86,
+        2125,
+        2098
+      ],
+      "visible_w": 1168,
+      "visible_h": 2012,
+      "horizontal_center_shift_ratio": -0.12594697,
+      "visible_height_ratio": 0.952652,
+      "visible_width_ratio": 0.458039
+    },
+    "wonwoo/원우_바디2_눈웃음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        957,
+        86,
+        2125,
+        2098
+      ],
+      "visible_w": 1168,
+      "visible_h": 2012,
+      "horizontal_center_shift_ratio": -0.12594697,
+      "visible_height_ratio": 0.952652,
+      "visible_width_ratio": 0.458039
+    },
+    "wonwoo/원우_바디2_미소.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        957,
+        86,
+        2125,
+        2098
+      ],
+      "visible_w": 1168,
+      "visible_h": 2012,
+      "horizontal_center_shift_ratio": -0.12594697,
+      "visible_height_ratio": 0.952652,
+      "visible_width_ratio": 0.458039
+    },
+    "wonwoo/원우_바디2_쎄함.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        957,
+        86,
+        2125,
+        2098
+      ],
+      "visible_w": 1168,
+      "visible_h": 2012,
+      "horizontal_center_shift_ratio": -0.12594697,
+      "visible_height_ratio": 0.952652,
+      "visible_width_ratio": 0.458039
+    },
+    "wonwoo/원우_바디2_어이없음.png": {
+      "width": 2550,
+      "height": 2112,
+      "bbox": [
+        957,
+        86,
+        2125,
+        2098
+      ],
+      "visible_w": 1168,
+      "visible_h": 2012,
+      "horizontal_center_shift_ratio": -0.12594697,
+      "visible_height_ratio": 0.952652,
+      "visible_width_ratio": 0.458039
+    }
+  }
+}
