@@ -299,6 +299,7 @@ button{background:#303743;border:1px solid #56606d;color:white;border-radius:9px
   }
   function adjacent(delta){if(!shownKeys.length)return;const index=Math.max(0,shownKeys.indexOf(pick.value));pick.value=shownKeys[(index+delta+shownKeys.length)%shownKeys.length];refresh();}
   function loading(message){beforeImg.hidden=true;afterImg.hidden=true;$('#beforeEmpty').hidden=false;$('#afterEmpty').hidden=false;$('#beforeEmpty').textContent=message;$('#afterEmpty').textContent=message;}
+  function clearPreview(showEmpty=false, message=''){beforeImg.hidden=true;afterImg.hidden=true;$('#beforeEmpty').hidden=!showEmpty;$('#afterEmpty').hidden=!showEmpty;if(showEmpty){$('#beforeEmpty').textContent=message;$('#afterEmpty').textContent=message;}}
 
   function createAnalyzer(){
     if (!('Worker' in window) || !('OffscreenCanvas' in window) || !('createImageBitmap' in window)) return null;
@@ -487,7 +488,7 @@ button{background:#303743;border:1px solid #56606d;color:white;border-radius:9px
     const phone=device.value==='phone';for(const id of ['#before','#after'])$(id).classList.toggle('phone',phone);
     if(!files.has(key)){ currentMetrics=null;currentURL='';currentKey='';loading(files.size?'검색 결과가 없어.':'PNG 파일을 불러와줘.');clearMetrics();return;}
     const item=files.get(key);
-    if(currentKey!==key){currentKey=key;currentMetrics=null;currentURL='';loading(analyzerWorker?'빠르게 분석 중…':'투명 여백 분석 중…');clearMetrics();}
+    if(currentKey!==key){currentKey=key;currentMetrics=null;currentURL='';clearPreview(false);clearMetrics();}
     try{
       const metrics=await analyze(item);
       if(request!==renderSerial||pick.value!==key)return;
@@ -496,7 +497,7 @@ button{background:#303743;border:1px solid #56606d;color:white;border-radius:9px
       updateAnalysisStatus();
     }catch(error){
       if(request!==renderSerial)return;
-      currentMetrics=null;currentURL='';loading(error.message||'이미지를 분석하지 못했어.');clearMetrics();
+      currentMetrics=null;currentURL='';clearPreview(false);clearMetrics();
       status.textContent=`${item.name}: ${error.message||'이미지 분석 실패'}`;
     }
   }
