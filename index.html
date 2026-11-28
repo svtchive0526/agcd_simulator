@@ -33,17 +33,19 @@ button{background:#303743;border:1px solid #56606d;color:white;border-radius:9px
 </head>
 <body><main>
 <h1>신도 · 1인 일러스트 중앙 정렬 시뮬레이터</h1>
-<p class="sub">일러스트를 직접 불러와 <strong>보정 전과 보정 후</strong>를 비교해봐. PNG의 투명 여백을 빠르게 분석해. (축소 탐색 + 정밀 보정) <strong>2인 배치에는 적용하지 않음.</strong></p>
+<p class="sub">일러스트를 직접 불러와 <strong>보정 전과 보정 후</strong>를 비교해봐. PNG의 투명 여백을 빠르게 분석하고, 결과를 이 브라우저에 저장해. (축소 탐색 + 정밀 보정) <strong>2인 배치에는 적용하지 않음.</strong></p>
 <section class="upload" id="dropzone" aria-label="PNG 업로드 영역">
   <div class="upload-header">
     <div><h2>PNG 불러오기</h2><p>PNG 한 장 또는 여러 장을 선택하거나 여기에 끌어 놓아줘.<br>폴더를 선택하면 그 안의 PNG도 한꺼번에 추가할 수 있어.</p></div>
     <div class="upload-actions">
       <label for="fileInput">PNG 파일 선택</label><input id="fileInput" type="file" accept=".png,image/png" multiple />
       <label for="folderInput">폴더 선택</label><input id="folderInput" type="file" webkitdirectory directory multiple />
-      <button id="clearBtn" type="button">모두 지우기</button>
+      <button id="clearBtn" type="button">이미지 목록 비우기</button>
+      <button id="cacheClearBtn" type="button" title="PNG 파일은 삭제하지 않고 저장된 보정값만 지워요.">분석 기록 삭제</button>
     </div>
   </div>
   <div id="uploadStatus" role="status" aria-live="polite">아직 불러온 이미지가 없어. 파일은 서버에 전송되지 않아.</div>
+  <div id="analysisStatus" aria-live="polite" style="font-size:12px;color:#a5adbb;margin-top:5px">이미지를 불러오면 사전 분석을 시작해.</div>
 </section>
 <div class="control">
 <label>캐릭터<select id="character"><option value="all">전체 캐릭터</option></select></label>
@@ -61,7 +63,7 @@ button{background:#303743;border:1px solid #56606d;color:white;border-radius:9px
 </div>
 <div class="stats"><div class="stat"><span>PNG 가로 크기</span><b id="width">—</b></div><div class="stat"><span>그림 영역 가로 크기</span><b id="content">—</b></div><div class="stat"><span>가로 보정량 (표시 높이 기준)</span><b id="shift">—</b></div></div>
 <p class="explain">보정식: <code>shiftX = (PNG중앙X − 불투명영역중앙X) / PNG높이 × 표시높이 × 배율</code>. 주황색 세로선이 화면 중앙이야. 얼굴이나 몸통 중심이 아니라 <strong>투명하지 않은 픽셀 전체의 중심</strong>으로 보정해. 팔을 크게 벌린 그림은 수동 미세 보정이 필요할 수 있어.</p>
-<p class="footer">PNG를 업로드한 브라우저에서만 분석 · 이미지 자동 저장/전송 없음 · 여러 장 선택과 폴더 불러오기 지원 · 빠른 분석 모드(웹 워커 + 축소 탐색 + 정밀 보정) 적용 · 게임 원본과 2인 배치 코드 변경 없음</p>
+<p class="footer">PNG 자체는 업로드하거나 저장하지 않음 · 계산된 보정 수치만 이 브라우저에 저장 · 같은 파일 재선택 시 재사용 · 선택한 이미지를 우선 분석 · 게임 원본과 2인 배치 코드 변경 없음</p>
 </main>
 
 <script>
@@ -73,6 +75,160 @@ button{background:#303743;border:1px solid #56606d;color:white;border-radius:9px
   const beforeImg=$('#beforeImg'),afterImg=$('#afterImg');
   const files=new Map();
   let shownKeys=[],renderSerial=0,currentKey='',currentMetrics=null,currentURL='';
+  // Keep just the numeric alignment results. PNG bytes never enter localStorage.
+  const CACHE_STORAGE_KEY='agcd_solo_alpha_alignment_v3';
+  const CACHE_MAX=1000;
+  const CACHE_SCHEMA=3;
+  const savedMetrics=new Map();
+  let cacheSaveTimer=null,cacheEnabled=true;
+  function validMetrics(m){
+    return !!m && Number.isFinite(m.width) && m.width>0
+      && Number.isFinite(m.height) && m.height>0
+      && Number.isFinite(m.bboxWidth) && m.bboxWidth>0 && m.bboxWidth<=m.width
+      && Number.isFinite(m.shiftRatio) && Math.abs(m.shiftRatio)<=m.width/m.height;
+  }
+  function makeIdentity(key,file){
+    // Equal names and byte lengths alone are unsafe for edited images.
+    // The browser-provided modification time distinguishes normal replacements.
+    return JSON.stringify([key,file.size,Number(file.lastModified)||0]);
+  }
+  try{
+    const raw=localStorage.getItem(CACHE_STORAGE_KEY);
+    const parsed=raw?JSON.parse(raw):null;
+    if(parsed && parsed.schema===CACHE_SCHEMA && Array.isArray(parsed.values)){
+      for(const [key,value] of parsed.values){
+        if(typeof key==='string' && value && validMetrics(value.metrics))
+          savedMetrics.set(key,{metrics:value.metrics,stamp:Number(value.stamp)||0});
+      }
+    }
+  }catch(error){ cacheEnabled=false; console.warn('[AGCD] Persistent cache unavailable:',error); }
+  function trimSavedMetrics(){
+    if(savedMetrics.size<=CACHE_MAX)return;
+    const ordered=[...savedMetrics.entries()].sort((a,b)=>a[1].stamp-b[1].stamp);
+    for(let i=0;i<ordered.length-CACHE_MAX;i++)savedMetrics.delete(ordered[i][0]);
+  }
+  function flushSavedMetrics(){
+    if(cacheSaveTimer!==null){clearTimeout(cacheSaveTimer);cacheSaveTimer=null;}
+    if(!cacheEnabled)return;
+    trimSavedMetrics();
+    try{localStorage.setItem(CACHE_STORAGE_KEY,JSON.stringify({schema:CACHE_SCHEMA,values:[...savedMetrics.entries()]}));}
+    catch(error){ cacheEnabled=false; console.warn('[AGCD] Could not persist metrics:',error); }
+  }
+  function saveMetricsSoon(){
+    if(!cacheEnabled || cacheSaveTimer!==null)return;
+    cacheSaveTimer=setTimeout(flushSavedMetrics,600);
+  }
+  function rememberMetrics(item,metrics){
+    if(!cacheEnabled || !validMetrics(metrics))return;
+    savedMetrics.set(item.identity,{metrics,stamp:Date.now()});
+    saveMetricsSoon();
+  }
+  function readCachedMetrics(item){
+    const found=savedMetrics.get(item.identity);
+    if(found && validMetrics(found.metrics)){
+      found.stamp=Date.now();
+      item.metrics=found.metrics;
+      item.fromCache=true;
+      return true;
+    }
+    return false;
+  }
+  const foregroundJobs=[],backgroundJobs=[];
+  let processingJobs=false,preanalysisTimer=null,batchGeneration=0;
+  const analysisStatus=$('#analysisStatus');
+  let progressPaintPending=false;
+  function updateAnalysisStatus(){
+    if(progressPaintPending)return;
+    progressPaintPending=true;
+    requestAnimationFrame(()=>{
+      progressPaintPending=false;
+      const entries=[...files.values()];
+      const done=entries.filter(item=>!!item.metrics).length;
+      const hits=entries.filter(item=>!!item.metrics&&item.fromCache).length;
+      const all=entries.length;
+      analysisStatus.textContent=all
+        ? `보정값 준비 ${done}/${all}장 · 이전 분석 재사용 ${hits}장 · 사전 분석 ${done===all?'완료':processingJobs?'진행 중':'대기 중'}${cacheEnabled?' · 브라우저 저장 ON':' · 저장 제한됨'}`
+        : `불러온 이미지 없음 · 기존 분석값 ${savedMetrics.size}개 저장${cacheEnabled?'':'(저장 제한됨)'}`;
+    });
+  }
+  function cancelQueuedJobs(){
+    for(const queue of [foregroundJobs,backgroundJobs]){
+      while(queue.length){
+        const job=queue.shift();
+        job.item.job=null;
+        job.reject(new Error('이미지 목록이 변경됐어.'));
+      }
+    }
+  }
+  function isCurrentItem(item,jobGeneration){return files.get(item.key)===item && item.generation===jobGeneration && jobGeneration===batchGeneration;}
+  async function pumpJobs(){
+    if(processingJobs)return;
+    processingJobs=true;
+    updateAnalysisStatus();
+    try{
+      while(foregroundJobs.length || backgroundJobs.length){
+        if(!foregroundJobs.length && document.hidden)break; // Pause pre-analysis in hidden tabs.
+        const job=foregroundJobs.shift()||backgroundJobs.shift();
+        job.item.job=null;
+        if(!isCurrentItem(job.item,job.generation)){
+          job.reject(new Error('이미지 목록이 변경됐어.'));
+          continue;
+        }
+        try{
+          const metrics=analyzerWorker
+            ? await analyzeFastInWorker(job.item.file)
+            : await analyzeFallback(job.item);
+          if(!isCurrentItem(job.item,job.generation)) throw new Error('이미지 목록이 변경됐어.');
+          if(!validMetrics(metrics))throw new Error('분석값이 유효하지 않아.');
+          job.item.metrics=metrics;
+          job.item.fromCache=false;
+          rememberMetrics(job.item,metrics);
+          job.resolve(metrics);
+        }catch(error){ job.reject(error); }
+        updateAnalysisStatus();
+        // Yield between files, including on devices without Worker support.
+        await new Promise(resolve=>setTimeout(resolve,0));
+      }
+    }finally{
+      processingJobs=false;
+      updateAnalysisStatus();
+    }
+  }
+  function enqueueMetrics(item,priority=false){
+    if(item.metrics)return Promise.resolve(item.metrics);
+    if(readCachedMetrics(item)){updateAnalysisStatus();return Promise.resolve(item.metrics);}
+    if(item.metricsPromise){
+      if(priority && item.job && item.job.priority!=='foreground'){
+        const pos=backgroundJobs.indexOf(item.job);
+        if(pos>=0){backgroundJobs.splice(pos,1);item.job.priority='foreground';foregroundJobs.unshift(item.job);}
+      }
+      return item.metricsPromise;
+    }
+    item.metricsPromise=new Promise((resolve,reject)=>{
+      const job={item,resolve,reject,priority:priority?'foreground':'background',generation:batchGeneration};
+      item.job=job;
+      (priority?foregroundJobs:backgroundJobs).push(job);
+    });
+    // A failed old job must not leave an unhandled rejection during pre-analysis.
+    const scheduled=item.metricsPromise;
+    scheduled.finally(()=>{if(item.metricsPromise===scheduled)item.metricsPromise=null;}).catch(()=>{});
+    pumpJobs();
+    return item.metricsPromise;
+  }
+  function schedulePreanalysis(){
+    if(preanalysisTimer!==null)clearTimeout(preanalysisTimer);
+    const generation=batchGeneration;
+    preanalysisTimer=setTimeout(()=>{
+      preanalysisTimer=null;
+      if(generation!==batchGeneration)return;
+      // Only selected file needs immediate paint; the rest are queued at low priority.
+      for(const item of files.values()){
+        if(item.key===pick.value)continue;
+        if(!item.metrics && !item.metricsPromise)enqueueMetrics(item,false).catch(()=>{});
+      }
+      updateAnalysisStatus();
+    },300);
+  }
   const pretty=s=>s.replace(/\.png$/i,'');
   const normalizePath=s=>String(s||'').replace(/\\/g,'/').normalize('NFC');
   const folderGuess=(path,name)=>{
@@ -82,18 +238,40 @@ button{background:#303743;border:1px solid #56606d;color:white;border-radius:9px
   };
   const isPng=f=>f && (/\.png$/i.test(f.name)||f.type==='image/png');
   function clearMetrics(){ $('#width').textContent='—';$('#content').textContent='—';$('#shift').textContent='—'; }
-  function disposeEntries(){ for(const item of files.values()) URL.revokeObjectURL(item.url);files.clear(); }
+  function disposeEntries(){
+    batchGeneration++;
+    if(preanalysisTimer!==null){clearTimeout(preanalysisTimer);preanalysisTimer=null;}
+    cancelQueuedJobs();
+    for(const item of files.values())URL.revokeObjectURL(item.url);
+    files.clear();
+    updateAnalysisStatus();
+  }
   function addFiles(list){
     const candidates=Array.from(list||[]).filter(f=>f&&f.size>0&&isPng(f));
     if(!candidates.length){ status.textContent='PNG 파일을 찾지 못했어. PNG를 선택해줘.';return; }
     let added=0,replaced=0;
+    // Invalidate queued jobs before swapping any file with the same name.
+    batchGeneration++;
+    if(preanalysisTimer!==null){clearTimeout(preanalysisTimer);preanalysisTimer=null;}
+    cancelQueuedJobs();
+    for(const item of files.values()){item.generation=batchGeneration;item.job=null;item.metricsPromise=null;}
+    const uploads=new Set();
     for(const file of candidates){
       const key=normalizePath(file.webkitRelativePath||file.name);
-      if(files.has(key)){ URL.revokeObjectURL(files.get(key).url);replaced++; } else added++;
-      files.set(key,{file,url:URL.createObjectURL(file),name:file.name,group:folderGuess(key,file.name),metrics:null,metricsPromise:null});
+      const old=files.get(key);
+      if(old){URL.revokeObjectURL(old.url);replaced++;}else added++;
+      const item={key,file,url:URL.createObjectURL(file),name:file.name,group:folderGuess(key,file.name),metrics:null,metricsPromise:null,job:null,generation:batchGeneration,
+        identity:makeIdentity(key,file),fromCache:false};
+      readCachedMetrics(item);
+      files.set(key,item);
+      uploads.add(key);
     }
-    status.textContent=`${files.size}장 불러옴 · 새로 추가 ${added}장${replaced?` · 같은 경로 교체 ${replaced}장`:''}. 선택한 이미지만 빠르게 분석해.`;
+    // Unchanged entries continue to use their resolved metrics.
+    if(uploads.has(currentKey)){currentKey='';currentMetrics=null;currentURL='';}
+    status.textContent=`${files.size}장 불러옴 · 새로 추가 ${added}장${replaced?` · 같은 경로 교체 ${replaced}장`:''}. 선택한 이미지를 우선 분석해.`;
     rebuildFilters();fillList(false);
+    schedulePreanalysis();
+    updateAnalysisStatus();
   }
   function rebuildFilters(){
     const previous=charFilter.value;
@@ -191,7 +369,9 @@ button{background:#303743;border:1px solid #56606d;color:white;border-radius:9px
       };
     `;
     const blob = new Blob([workerCode], { type: 'text/javascript' });
-    return new Worker(URL.createObjectURL(blob));
+    const blobURL=URL.createObjectURL(blob);
+    try{const worker=new Worker(blobURL);worker.addEventListener('message',()=>{URL.revokeObjectURL(blobURL);},{once:true});return worker;}
+    catch(error){URL.revokeObjectURL(blobURL);console.warn('[AGCD] Falling back to main-thread analyzer:',error);return null;}
   }
 
   const analyzerWorker = createAnalyzer();
@@ -282,21 +462,7 @@ button{background:#303743;border:1px solid #56606d;color:white;border-radius:9px
     });
   }
 
-  async function analyze(item){
-    if(item.metrics)return item.metrics;
-    if(item.metricsPromise)return item.metricsPromise;
-    item.metricsPromise=(async()=>{
-      try{
-        const result = analyzerWorker ? await analyzeFastInWorker(item.file) : await analyzeFallback(item);
-        item.metrics = result;
-        return result;
-      } finally {
-        item.metricsPromise = null;
-      }
-    })();
-    return item.metricsPromise;
-  }
-
+  function analyze(item){return enqueueMetrics(item,true);}
   function paint(){
     if(!currentMetrics||!currentURL)return;
     const p=currentMetrics,factor=Number(scale.value)/100,phone=device.value==='phone';
@@ -326,7 +492,8 @@ button{background:#303743;border:1px solid #56606d;color:white;border-radius:9px
       const metrics=await analyze(item);
       if(request!==renderSerial||pick.value!==key)return;
       currentURL=item.url;currentMetrics=metrics;paint();
-      status.textContent=`${files.size}장 중 ${item.name} 표시 중 · 중심 보정값 ${(metrics.shiftRatio*100).toFixed(2)}%${analyzerWorker?' · 빠른 분석':''}`;
+      status.textContent=`${files.size}장 중 ${item.name} 표시 중 · 중심 보정값 ${(metrics.shiftRatio*100).toFixed(2)}%${item.fromCache?' · 저장된 분석값 재사용':analyzerWorker?' · 빠른 분석':''}`;
+      updateAnalysisStatus();
     }catch(error){
       if(request!==renderSerial)return;
       currentMetrics=null;currentURL='';loading(error.message||'이미지를 분석하지 못했어.');clearMetrics();
@@ -335,7 +502,19 @@ button{background:#303743;border:1px solid #56606d;color:white;border-radius:9px
   }
   $('#fileInput').addEventListener('change',e=>{addFiles(e.target.files);e.target.value='';});
   $('#folderInput').addEventListener('change',e=>{addFiles(e.target.files);e.target.value='';});
-  $('#clearBtn').addEventListener('click',()=>{renderSerial++;disposeEntries();rebuildFilters();search.value='';charFilter.value='all';currentMetrics=null;currentURL='';currentKey='';currentMetrics=null;fillList(false);status.textContent='모두 지웠어. 이미지는 서버에 저장되지 않아.';});
+  $('#clearBtn').addEventListener('click',()=>{
+    renderSerial++;disposeEntries();search.value='';charFilter.value='all';currentMetrics=null;currentURL='';currentKey='';
+    rebuildFilters();fillList(false);status.textContent='이미지 목록을 비웠어. 저장된 보정값은 다음 업로드 때 재사용돼.';
+  });
+  $('#cacheClearBtn').addEventListener('click',()=>{
+    savedMetrics.clear();
+    if(cacheSaveTimer!==null){clearTimeout(cacheSaveTimer);cacheSaveTimer=null;}
+    try{localStorage.removeItem(CACHE_STORAGE_KEY);cacheEnabled=true;}
+    catch(error){cacheEnabled=false;}
+    for(const item of files.values())item.fromCache=false;
+    updateAnalysisStatus();
+    status.textContent='브라우저에 저장된 분석 기록을 지웠어. 업로드된 PNG는 유지돼.';
+  });
   const dropzone=$('#dropzone');
   for(const name of ['dragenter','dragover'])dropzone.addEventListener(name,e=>{e.preventDefault();dropzone.classList.add('dragging');});
   for(const name of ['dragleave','drop'])dropzone.addEventListener(name,e=>{e.preventDefault();dropzone.classList.remove('dragging');});
@@ -350,8 +529,10 @@ button{background:#303743;border:1px solid #56606d;color:white;border-radius:9px
     marks.forEach(el=>el.style.display=hidden?'block':'none');
     $('#lineBtn').textContent=hidden?'중앙선 숨기기':'중앙선 보이기';
   });
-  window.addEventListener('pagehide',()=>{disposeEntries(); if(analyzerWorker) analyzerWorker.terminate();},{once:true});
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)pumpJobs();});
+  window.addEventListener('pagehide',()=>{flushSavedMetrics();disposeEntries(); if(analyzerWorker) analyzerWorker.terminate();},{once:true});
   fillList(false);
+  updateAnalysisStatus();
 })();
 </script>
 
